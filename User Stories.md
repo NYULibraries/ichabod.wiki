@@ -1,3 +1,28 @@
+User stories are a way to capture a system's functional requirements.
+
+From [Wikipedia](http://en.wikipedia.org/wiki/User_story)
+> a user story is one or more sentences in the everyday ... language of the end user ... 
+> that captures what a user does or needs to do...
+
+> User stories are a quick way of handling customer requirements without having to create 
+> formalized requirement documents and without performing administrative tasks related to 
+> maintaining them.
+
+For Hydra-NYU, we write user stories to quickly and efficiently 
+capture the 'who', 'what', 'where' and 'why' of a functional requirement. 
+
+## Templates
+We use two templates for writing our user stories.
+They are semantically the same, but some authors may prefer one or the other
+
+- "As a who where, I what because why."
+- "As a role where, I want goal/desire so that benefit."
+
+## The Users
+- NYU Community
+
+## The Stories
+
 As a cataloger, I want to be able to input metadata for an asset, and then later, I want to be able to modify or delete that metadata, so that I can ensure the accuracy of the information I’m including.
 
 As a cataloger, I want to have permission to edit only the metadata for which I am authorized, i.e., a particular collection’s metadata, so that I can protect my own metadata and others from inadvertent modification.
