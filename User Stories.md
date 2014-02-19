@@ -1,5 +1,3 @@
-## User Stories
-
 As a cataloger, I want to be able to input metadata for an asset, and then later, I want to be able to modify or delete that metadata, so that I can ensure the accuracy of the information I’m including.
 
 As a cataloger, I want to have permission to edit only the metadata for which I am authorized, i.e., a particular collection’s metadata, so that I can protect my own metadata and others from inadvertent modification.
