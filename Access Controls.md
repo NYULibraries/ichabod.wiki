@@ -84,11 +84,11 @@ def edit_permissions
 end
 ```
 
-Essentially we setup our users' in `edit_groups` in the object and we get all this free authorization on `:edit`, `:update`, and `:destroy`. This makes adding `authorize!` statements in the related controller trivial, as you'll see below.
+Essentially we setup our users in `edit_groups` on the object and we get all this free authorization on `:edit`, `:update`, and `:destroy`. This makes adding `authorize!` statements in the related controller trivial, as you'll see below.
 
 ## Customize and override Hydra's default CanCan functionality
 
-Hydra has a number of functions which is loads in an order to specify all of the application's permissions. In our local ability file we can override any of these if need be but there are two specific ones left unimplemented and which we have setup:
+Hydra has a number of functions which it loads in a specific order to determine all of the application's permissions. In our local ability file we can override any of these if need be but there are two specific ones left unimplemented and which we have setup here:
 
 ```ruby
 # app/models/ability.rb
@@ -114,13 +114,13 @@ Hydra does not implement `create_permissions` at all and leaves that bit of func
 
 ## Add `authorize!` statements to the controller
 
-[CanCan's `authorize!` function](https://github.com/ryanb/cancan/blob/master/lib/cancan/ability.rb#L201) checks the rules laid out in the ability file and raises a `CanCan::AccessDenied` error if the user `cannot?`. We do a global rescue handler for this error in the `application_controller.rb` as suggested by the CanCan wiki.
+[CanCan's `authorize!` function](https://github.com/ryanb/cancan/blob/master/lib/cancan/ability.rb#L201) checks the rules laid out in the ability file and raises a `CanCan::AccessDenied` error if the user `cannot?`. We have a global rescue handler for this error in the `application_controller.rb` as suggested by the CanCan wiki.
 
-In the controller which needs authorization (in this case `nyucores_controller.rb`) before we perform any action on an object we should authorize the user for that action.
+We should authorize the current user in the controller (in this case `nyucores_controller.rb`) before we perform any action on an object.
 
-The Hydra implementation of CanCan will look at the ActiveFedora object, the SolrDocument or the item's id to see if we can perform the called action on this object. As shown above it will first check against the item id, which is the fastest method since [it checks the cache first and then the solr index](https://github.com/projecthydra/hydra-head/blob/f984803cd05605aa8ebf03222e26c458c87cc8fd/hydra-access-controls/lib/hydra/permissions_query.rb#L5).
+The Hydra implementation of CanCan will look at the ActiveFedora object, the SolrDocument or the item's `id` to see if we can perform the called action on this object. As shown above it will first check against the item `id`, which is the fastest method since [it checks the cache first and then the solr index](https://github.com/projecthydra/hydra-head/blob/f984803cd05605aa8ebf03222e26c458c87cc8fd/hydra-access-controls/lib/hydra/permissions_query.rb#L5).
 
-This is why [Hydra recommends](https://github.com/projecthydra/hydra-head/tree/master/hydra-access-controls#enforcing-hydra-based-access-controls-using-cancan-and-hydraability) constructing you authorize statements in controller like this:
+This is why [Hydra recommends](https://github.com/projecthydra/hydra-head/tree/master/hydra-access-controls#enforcing-hydra-based-access-controls-using-cancan-and-hydraability) constructing your authorize statements in the controller like this:
 
 ```ruby
 # app/controllers/nyucores_controller.rb
@@ -131,7 +131,7 @@ def edit
 end
 ```
 
-On actions where this doesn't make sense because there is no id in the params (e.g. a new object is being created) we can pass in the `ActiveFedora::Base` object after it's been created and subsequently authorize:
+On actions where this doesn't make sense because there is no `id` in the params (e.g. a new object is being created) we can pass in the `ActiveFedora::Base` object after it has been created and subsequently authorize:
 
 ```ruby
 # app/controllers/nyucores_controller.rb
@@ -142,11 +142,11 @@ def new
 end
 ```
 
-**To be investigated:** I believe that using the CanCan magic known as [`load_and_authorize_resource`](https://github.com/ryanb/cancan/wiki/authorizing-controller-actions) at the top of the controller could get you the same effect but more slowly.
+**To be investigated:** I believe that using the CanCan magic known as [`load_and_authorize_resource`](https://github.com/ryanb/cancan/wiki/authorizing-controller-actions) at the top of the controller could get you the same effect but likely without the efficiency Hydra built in.
 
 ## Gated access in the discovery interface (aka Blacklight)
 
-We have not activated gated access for discovery, that is, everyone can search and view the records through the Blacklight search. Because Hydra indexes the rights into Solr they have made a way to easily activate gated access in blacklight by commenting out the following lines:
+We have not activated gated access for discovery, that is, everyone can search and view the records through the Blacklight search. Because Hydra indexes the permissions into Solr they have made a way to easily activate gated access in Blacklight by uncommenting the following lines:
 
 ```ruby
 # app/controllers/catalog_controller.rb
