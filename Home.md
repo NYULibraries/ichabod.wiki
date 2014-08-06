@@ -1,9 +1,9 @@
-## What is Hydra-NYU?
+## What is Ichabod?
 
-A search interface powered by [Hydra](https://github.com/projecthydra/hydra) for [NYUCore](https://github.com/NYULibraries/nyucore) items.
+A search interface powered by [Hydra](https://github.com/projecthydra/hydra) for NYU repository data remediation and discovery.
 
-## Are you actively developing Hydra-NYU?
-You bet. This is just a prototype at the moment and expect it to constantly be changing. Roadmap is forthcoming.
+## Are you actively developing Ichabod?
+You bet. This is a work-in-progress so expect constant updates before there is a stable version.
 
 ## Can I help?
 Check out our [[Contributing]] wiki page.
