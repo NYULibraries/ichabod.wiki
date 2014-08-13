@@ -6,7 +6,7 @@ We encourage the following for getting enhancements/fixed incorporated into Hydr
 3. Fork the repo and submit a pull request on GitHub, bonus points for increasing the testing coverage
 
 ## Testing
-[We](https://coveralls.io/r/NYULibraries/hydra-nyu)
+[We](https://coveralls.io/r/NYULibraries/ichabod)
 [love](https://coveralls.io/r/NYULibraries/nyulibraries-assets)
 [tests](https://coveralls.io/r/NYULibraries/authpds-nyu).
 [Seriously](https://coveralls.io/r/NYULibraries/nyulibraries-deploy).
