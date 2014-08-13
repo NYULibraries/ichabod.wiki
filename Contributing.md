@@ -13,15 +13,15 @@ We encourage the following for getting enhancements/fixed incorporated into Hydr
 Please make sure you have tests to accompany your code changes.
 A pull request with just a failing test is lovely.  
 A pull request with just code changes and no tests is whatever the opposite of lovely is.
-Tests are in [`test`](/NYULibraries/hydra-nyu/blob/master/test).
-For testing framework, we use the [default Rails mechanisms](http://guides.rubyonrails.org/testing.html).
+Tests are in [`spec`](/NYULibraries/ichabod/blob/master/spec) and [`features`](/NYULibraries/ichabod/blob/master/features).
+For testing frameworks, we use the [RSpec](http://rspec.info) and [Cucumber](http://cukes.info).
 For deterministic HTTP testing we use [VCR](/vcr/vcr).
 
 ## Environments
 Just a development environment currently. Not anywhere near production ready.
 
 ## Deploy
-We use Jenkins and capistrano to deploy our code, so once your pull request has been merged, the changes will be
+We use Jenkins and Capistrano to deploy our code, so once your pull request has been merged, the changes will be
 pushed automatically to the appropriate environment. For quick deployment we have a set of [shared deployment scripts](https://github.com/NYULibraries/nyulibraries-deploy).
 
 ### UI
