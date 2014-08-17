@@ -1,4 +1,4 @@
-**8/13/14**
+## 8/13/14
 
 We're still focused on getting a beta environment set up and adding more collections. We have pretty much the user stories we need for the beta instance (tagged 'beta release', e.g., [2]). For added collections, we defrosted and assigned acceptance criteria for stories on web archives [3] and research guides [4], and confirmed that Kate is still working on the FDA NGO story [5]. 
 
@@ -44,7 +44,7 @@ Daniel
 [14] https://github.com/NYULibraries/ichabod/wiki/Backlog-Grooming-Notes  
 
 
-**8/1/14**
+## 8/1/14
 
 We prepared for the Sprint Planning meeting on Thursday by pulling new stories from the icebox into the backlog and formulating acceptance criteria. As mentioned in my previous set of notes, the priorities right now are setting up the production beta instance and getting more collections indexed (starting with NGO PDFs and Rosy the Riveter).
 
@@ -67,7 +67,7 @@ I think that's pretty much it, other than what's captured in PivotalTracker. Hop
 [3] https://www.pivotaltracker.com/story/show/73890768  
 
 
-**7/23/14**
+## 7/23/14
 
 We noted that several Ichabod members are tied up with Primo upgrades and not able to re-engage with Ichabod until Tuesday.
 
