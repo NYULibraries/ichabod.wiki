@@ -1,0 +1,43 @@
+8/13/14
+
+We're still focused on getting a beta environment set up and adding more collections. We have pretty much the user stories we need for the beta instance (tagged 'beta release', e.g., [2]). For added collections, we defrosted and assigned acceptance criteria for stories on web archives [3] and research guides [4], and confirmed that Kate is still working on the FDA NGO story [5]. 
+
+Daniel said he still wants to collect more user stories for web archives. We have several good ones in PivotalTracker, but all were all submitted by the Avery Fisher Center. He said he would reach out to Nancy Cricco, Tim Johnson, and Chela Weber, and ask them to review the current stories (tagged "Websites" in PivotalTracker) and submit others if and as needed.  [BTW, one thing that becomes more obvious when the Avery Fisher stories are viewed side-by-side, is their desire to have all composer names indexed in Ichabod, but have Ichabod link back only to the collection-level page in archive.org (e.g., [6] and [7]). This adds a certain complexity that needs to be considered by Ichabod developers, namely, as one story suggests: "As a curator of an NYU Library web archive, I want an automated mechanism that will update the BobCat database whenever a new named entity is added to the archive landing page, so that, e.g., a BobCat author search for an added personal name will include the web archive landing page in the search result" [8].]
+
+For the collection stories that we just brought in, we wanted to be sure that sufficient metadata were already available for harvesting, and that we wouldn't need to rely on full text indexing. E.g., is there something there that maps to NYU-Core 'type' or language? In the acceptance criteria, though, we ended up just specifying the the creator name element for websites, and the title element for research guides.
+
+Daniel expressed his concern about consistent application of value vocabularies for the 'type' element, and wondered if we should be using registered terms from the Open Metadata Registry. [He was thinking about the linked data RDA vocabularies for content, media, and carrier [9,10,11] but perhaps DCMI 'type' values [12] are granular enough?]
+
+We discussed our assumption (i.e,. as our 'minimum viable product') that Ichabod's contents will be piped into the Books and More tab. But Scot mentioned recent a Finding Aids Portal user story from Chela, namely, "I want to limit to digital format so I can work from home," and we recognize that this is hard to achieve in Primo, i.e., our current Books & More tab. So here's a compelling case for a dedicated discovery portal for digital collections, especially if it allows us to assign multiple types to individual resources, e.g., 'digital object' *and* 'finding aid', and avoids the dedup/merging that can interfere with filtering and faceting by type. Carol mentioned that there is already an issue in Primo with AWDL digital texts conflating with their physical counterparts, and not being discoverable by type. Scot mentioned that Allen is trying to avoid a similar problem with MARCit by assigning SFX e-journals a unique resource type.  Ichabod does not impose a single resource type (and does not apply dedud/merge) so one could assign as many terms as needed. 
+
+We agreed that we still want to hold an "Ichabod Product Workshop", but it needs to be rescheduled.
+
+Carol mentioned that AWDL is currently managed in Aleph, and might better be managed in Ichabod (for reason mentioned above, i.e,. to avoid mutually exclusive tpe assignment and dedup/merge as it gets piped into Primo). 
+
+That raised the question of why and when KARMS considers Aleph the metadata repository of choice.   Daniel suggested three main criteria:
+
+* Authority control (e.g., for consistency of access points and thesaural browsing)
+
+* Inventory control (e.g., for status-tracking physical items)
+
+* Fiscal control (e.g., for submitting orders, managing budgets, tracking invoices)
+
+How do these roles relate to Ichabod? Aleph is currently our best bet for authority control. In the long term, though, we we need something scalable across multiple repositories. [And work's being done in the Hydra community to support a broader solution, e.g., the "Question Authority" Ruby gem [13].) Aleph Inventory control is primarily used for physical collections, so most likely not a factor for digital collections in Ichabod. I doubt we'd want or need to reproduce fiscal control outside of Aleph, so certain kinds of e-book collections, e.g., Academic Press titles, that require title-by-title invoicing will likely continue in Aleph, and, therefore, their descriptive metadata will likewise continue to be stored in Aleph (versus, say, Ichabod).]
+
+[Finally, for easier future reference, I'm going to post my meeting notes on the github wiki [14]].
+
+Daniel
+
+[1] http://guide.agilealliance.org/guide/backlog-grooming.html
+[2] https://www.pivotaltracker.com/story/show/73890534
+[3] https://www.pivotaltracker.com/story/show/67578010
+[4] https://www.pivotaltracker.com/story/show/67209752 
+[5] https://www.pivotaltracker.com/story/show/73888330
+[6] https://www.pivotaltracker.com/story/show/67578010
+[7] https://www.pivotaltracker.com/story/show/68319844
+[8] https://www.pivotaltracker.com/story/show/68322322
+[9] http://metadataregistry.org/concept/list/page/1/vocabulary_id/45.html
+[10] http://metadataregistry.org/concept/list/vocabulary_id/46.html
+[11] http://metadataregistry.org/concept/list/vocabulary_id/37.html
+[12] http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=elements#H7
+[13] https://github.com/projecthydra-labs/questioning_authority
