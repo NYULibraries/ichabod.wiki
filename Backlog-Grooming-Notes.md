@@ -24,20 +24,64 @@ That raised the question of why and when KARMS considers Aleph the metadata repo
 
 How do these roles relate to Ichabod? Aleph is currently our best bet for authority control. In the long term, though, we we need something scalable across multiple repositories. [And work's being done in the Hydra community to support a broader solution, e.g., the "Question Authority" Ruby gem [13].) Aleph Inventory control is primarily used for physical collections, so most likely not a factor for digital collections in Ichabod. I doubt we'd want or need to reproduce fiscal control outside of Aleph, so certain kinds of e-book collections, e.g., Academic Press titles, that require title-by-title invoicing will likely continue in Aleph, and, therefore, their descriptive metadata will likewise continue to be stored in Aleph (versus, say, Ichabod).]
 
-[Finally, for easier future reference, I'm also posting my notes on the github wiki [14]].
+[For easier future reference, I'm also posting my notes on the github wiki [14]].
 
 Daniel
 
-[1] http://guide.agilealliance.org/guide/backlog-grooming.html
-[2] https://www.pivotaltracker.com/story/show/73890534
-[3] https://www.pivotaltracker.com/story/show/67578010
-[4] https://www.pivotaltracker.com/story/show/67209752 
-[5] https://www.pivotaltracker.com/story/show/73888330
-[6] https://www.pivotaltracker.com/story/show/67578010
-[7] https://www.pivotaltracker.com/story/show/68319844
-[8] https://www.pivotaltracker.com/story/show/68322322
-[9] http://metadataregistry.org/concept/list/page/1/vocabulary_id/45.html
-[10] http://metadataregistry.org/concept/list/vocabulary_id/46.html
-[11] http://metadataregistry.org/concept/list/vocabulary_id/37.html
-[12] http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=elements#H7
-[13] https://github.com/projecthydra-labs/questioning_authority
+[1] http://guide.agilealliance.org/guide/backlog-grooming.html  
+[2] https://www.pivotaltracker.com/story/show/73890534  
+[3] https://www.pivotaltracker.com/story/show/67578010  
+[4] https://www.pivotaltracker.com/story/show/67209752   
+[5] https://www.pivotaltracker.com/story/show/73888330  
+[6] https://www.pivotaltracker.com/story/show/67578010  
+[7] https://www.pivotaltracker.com/story/show/68319844  
+[8] https://www.pivotaltracker.com/story/show/68322322  
+[9] http://metadataregistry.org/concept/list/page/1/vocabulary_id/45.html  
+[10] http://metadataregistry.org/concept/list/vocabulary_id/46.html  
+[11] http://metadataregistry.org/concept/list/vocabulary_id/37.html  
+[12] http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=elements#H7  
+[13] https://github.com/projecthydra-labs/questioning_authority  
+[14] https://github.com/NYULibraries/ichabod/wiki/Backlog-Grooming-Notes  
+
+
+**8/1/14**
+
+We prepared for the Sprint Planning meeting on Thursday by pulling new stories from the icebox into the backlog and formulating acceptance criteria. As mentioned in my previous set of notes, the priorities right now are setting up the production beta instance and getting more collections indexed (starting with NGO PDFs and Rosy the Riveter).
+
+We reminded ourselves that we're still assuming that Ichabod metadata will find their way into Primo. But that'a future user story.[1]
+
+We created a new user story about CRUD permissions management [2], but left it in the icebox. We reminded ourselves that Grouper is appealing because it provides a a UI and is portable (e.g., not just tied to Fedora, can also be used with R*).
+
+Scot mentioned that he, Barnaby, and Corey would be discussing the Ichabod technology stack on Thursday.
+
+We discussed SSL certificates and that Ryan should be able to request as many as needed from University ITS.
+
+We talked about the Production Solr story [3] and whether we'd want to use DLTS's ITS-hosted Solr server or WebSolr, or something else.
+
+Scot volunteered to add 'tasks' to the newly-defrosted user stories.
+
+I think that's pretty much it, other than what's captured in PivotalTracker. Hope it's helpful. Let me know if you have questions.
+
+[1] https://www.pivotaltracker.com/story/show/66549904  
+[2] https://www.pivotaltracker.com/story/show/75974276  
+[3] https://www.pivotaltracker.com/story/show/73890768  
+
+
+**7/23/14**
+
+We noted that several Ichabod members are tied up with Primo upgrades and not able to re-engage with Ichabod until Tuesday.
+
+We determined that all Current stories have been assigned complexity points and owners in PivotalTracker.
+
+We discussed and changed the label “metadata remediation” to “metadata CRUD”, since that seems a more accurate description of what’s involved. Remediation will come later as we explore tools like Open Refine.
+
+We discussed the story about adding new elements to NYU Core [1], noting that the goal is to get all of the ‘touch points’ into one place (vs. six?) in the Ichabod stack, and thereby make extensions easier to implement.
+
+We discussed the story about filtering on multiple collection facet values [2] and noted that this is more about Boolean intersections than unions, so possibly less complex to implement.
+
+We discussed the idea of a 1.5 hour session to look at Ichabod from a higher-level perspective, share ideas, assumptions, interests, as we move forward. (Scot mentioned this in today's scrum.) For example, to what extent is Ichabod to be a publishing platform, a discovery portal, and/or a metadata remediation tool? What does the minimal viable product look like? Scot will schedule a meeting time.
+
+- Daniel
+
+[1] https://www.pivotaltracker.com/story/show/71678786  
+[2] https://www.pivotaltracker.com/story/show/71324512  
