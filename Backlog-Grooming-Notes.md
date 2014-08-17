@@ -1,4 +1,4 @@
-8/13/14
+**8/13/14**
 
 We're still focused on getting a beta environment set up and adding more collections. We have pretty much the user stories we need for the beta instance (tagged 'beta release', e.g., [2]). For added collections, we defrosted and assigned acceptance criteria for stories on web archives [3] and research guides [4], and confirmed that Kate is still working on the FDA NGO story [5]. 
 
@@ -12,7 +12,7 @@ We discussed our assumption (i.e,. as our 'minimum viable product') that Ichabod
 
 We agreed that we still want to hold an "Ichabod Product Workshop", but it needs to be rescheduled.
 
-Carol mentioned that AWDL is currently managed in Aleph, and might better be managed in Ichabod (for reason mentioned above, i.e,. to avoid mutually exclusive tpe assignment and dedup/merge as it gets piped into Primo). 
+Carol mentioned that AWDL is currently managed in Aleph, and might better be managed in Ichabod (for reasons mentioned above, i.e,. to avoid mutually exclusive type assignment and dedup/merge as it gets piped into Primo). 
 
 That raised the question of why and when KARMS considers Aleph the metadata repository of choice.   Daniel suggested three main criteria:
 
@@ -24,7 +24,7 @@ That raised the question of why and when KARMS considers Aleph the metadata repo
 
 How do these roles relate to Ichabod? Aleph is currently our best bet for authority control. In the long term, though, we we need something scalable across multiple repositories. [And work's being done in the Hydra community to support a broader solution, e.g., the "Question Authority" Ruby gem [13].) Aleph Inventory control is primarily used for physical collections, so most likely not a factor for digital collections in Ichabod. I doubt we'd want or need to reproduce fiscal control outside of Aleph, so certain kinds of e-book collections, e.g., Academic Press titles, that require title-by-title invoicing will likely continue in Aleph, and, therefore, their descriptive metadata will likewise continue to be stored in Aleph (versus, say, Ichabod).]
 
-[Finally, for easier future reference, I'm going to post my meeting notes on the github wiki [14]].
+[Finally, for easier future reference, I'm also posting my notes on the github wiki [14]].
 
 Daniel
 
