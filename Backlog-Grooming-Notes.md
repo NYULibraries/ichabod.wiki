@@ -17,7 +17,9 @@ Carol volunteered for the Grouper workflow chore
 We discussed whether we need a chore for an API document that can be read by a developer. E.g., how to get data out of Ichabod and into Primo. (In addition to the chore for actually implementing the API?)
 
 [1] http://en.wikipedia.org/wiki/Kanban_(development)
+
 [2] https://www.pivotaltracker.com/story/show/70441694
+
 [3] https://www.pivotaltracker.com/story/show/78290270
 
 ## 8/13/14
