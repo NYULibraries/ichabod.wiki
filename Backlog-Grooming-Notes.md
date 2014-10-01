@@ -1,3 +1,25 @@
+## 9/3/14
+
+Considering current availability and work pattern of developers, we discussed switching from Scrum to a different type of agile management that maybe counts as "Kanban" [1].This would mean less focus on sprint planning, and more freedom to pick off user stories as project members are available. We would continue to have regular scrum meetings.
+
+Carol mentioned that Alberto is back from Hydra camp and might be able to take on a user story after a few weeks. 
+
+We agreed that any story that begins with "As a developer" should be changed from a Feature-type story to a Chore. 
+
+Daniel mentioned that Carolina is leaving NYU, so we reassigned her active story to Barnaby and Scot: "As a GIS cataloger I want to be able to log in so that I can create/update/delete metadata for GIS records."[2] We added a new task to add Daniel and Carol as 'GIS catalogers' so they could test and accept the ability to log-in in through this designated role.
+
+We moved two stories from the freezer to the backlog. 
+
+We discussed the need for consistent behavior of hyperlinks. E.g., when you click on Rosy the Riveter collection link, should it redirect search within Ichabod, or take you to the collection description page in Drupal? (cf. [3])
+
+Carol volunteered for the Grouper workflow chore  
+
+We discussed whether we need a chore for an API document that can be read by a developer. E.g., how to get data out of Ichabod and into Primo. (In addition to the chore for actually implementing the API?)
+
+[1] http://en.wikipedia.org/wiki/Kanban_(development)
+[2] https://www.pivotaltracker.com/story/show/70441694
+[3] https://www.pivotaltracker.com/story/show/78290270
+
 ## 8/13/14
 
 We're still focused on getting a beta environment set up and adding more collections. We have pretty much the user stories we need for the beta instance (tagged 'beta release', e.g., [2]). For added collections, we defrosted and assigned acceptance criteria for stories on web archives [3] and research guides [4], and confirmed that Kate is still working on the FDA NGO story [5]. 
