@@ -1,3 +1,38 @@
+## 10/1/14
+
+* Barnaby, Scot, Carol and Daniel discussed the need for a clear statement on Ichabod's goals. This need is reflected in calls for a product workshop, questions Carol and Daniel are receiving from various quarters, and the fact that a Strat Initiative report/recommendation is expected at the end of this calendar year.  We think the short term goal should be to get all of Ichabod content piped into Primo, i.e., the BobCat "Books & More" tab. A longer term goal could be to build advanced aggregation, normalization, and remediation functionality directly into the Hydra stack, but at the moment we lean heavily on Primo for normalization, deduping, FRBRizing, etc. Scot reminded us that some normalization can also be handled at the Solr level. 
+ 
+
+* Scot mentioned a much simplified BobCat search UI in development for TNS [1], where the number of tabs is reduced, and metadata from SFX (articles) and Metalib (databases) are folded into the Books & More tab. One of the remaining tabs (current "Articles and Databases"?) could be re purposed for EDS.  
+
+ 
+* Are we ready to send metadata from Ichabod to Primo?  Do we want to use the Solr API or build an Ichabod API?  Note that Some Ichabod fields are not indexed in Solr, e.g., the resource download URLs. So if API is from Solr,  Mike would need to add such fields in Primo via norm rules.    
+
+* Mike H. will need to develop mapping from Solr into PNX, and resource types need to be explicitly mapped to corresponding fields in BobCat, e.g., geo-spatial data and NGO reports. 
+
+* We need to talk more with Corey and Mike about what, if any, of the old Primo-based Union Digital Catalog norm rules can be re-purposed for Ichabod. We're inviting Mike and Corey to a backlog grooming session in two weeks.  
+
+* We're mindful that one of the down sides of managing norm rules in Primo is the lack of programmatic access (given forced web interface and Oracle restrictions). Eric Nord at Brigham Young University (BYU) has accomplished something interesting in this regard (doing all of his XML normalization in a locally-managed MySQL database, before mapping fields 1:1 to PNX), and we should consult with them at some point.
+
+* User story about standardizing display fields in Ichabod (assigned to Daniel? [1]) is less urgent if we decide to have primary access through Primo (for now).
+
+* We still need to do a sprint on authentication and metadata editing (scheduled for Thursday, Oct. 9th.)
+
+* Esha is pulling AWDL metadata from Aleph.  Will that create duplicates in Primo (i.e., Aleph records already piped to Primo to which we're adding same set of records piped via Ichabod)? Do we want to remove the pre-existing records from Aleph first?  Do we want to just see how they get deduped/merged? 
+
+* Since Dawn Gross is leaving NYU and won't be available to consult with, would HIDVL be a better test case than AWDL? HIDVL is also cataloged in Aleph, through indirectly using an old DMD input form.
+
+* In general, could we do more with MARC data in Ichabod? What about a workflow that sends metadata from Aleph to Ichabod for augmentation, and then sends it from there to Primo? Remember that Blacklight was designed specifically with MARC in mind. 
+
+* Daniel will look into ways of exporting to WorldCat independently of Aleph, in cases where Ichabod or Primo becomes a repository of record.  Allen Jones mentioned the Digital Collections Gateway where one can automate OAI harvests into WorldCat [3]. 
+
+[1] https://www.pivotaltracker.com/story/show/73889788
+
+[2] http://bobcatdev.library.nyu.edu/primo_library/libweb/action/search.do?vid=NS2
+
+[3] https://oclc.org/digital-gateway/gettingstarted.en.html
+
+
 ## 9/3/14
 
 Considering current availability and work pattern of developers, we discussed switching from Scrum to a different type of agile management that maybe counts as "Kanban" [1].This would mean less focus on sprint planning, and more freedom to pick off user stories as project members are available. We would continue to have regular scrum meetings.
