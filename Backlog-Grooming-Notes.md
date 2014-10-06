@@ -6,7 +6,7 @@
 * Scot mentioned a much simplified BobCat search UI in development for TNS [1], where the number of tabs is reduced, and metadata from SFX (articles) and Metalib (databases) are folded into the Books & More tab. One of the remaining tabs (current "Articles and Databases"?) could be re purposed for EDS.  
 
  
-* Are we ready to send metadata from Ichabod to Primo?  Do we want to use the Solr API or build an Ichabod API?  Note that Some Ichabod fields are not indexed in Solr, e.g., the resource download URLs. So if API is from Solr,  Mike would need to add such fields in Primo via norm rules.    
+* Are we ready to send metadata from Ichabod to Primo?  Do we want to use the Solr API or build an Ichabod API?  Note that Some Ichabod fields are not indexed in Solr, e.g., the resource download URL and instructions. So if API is from Solr,  Mike would need to add such fields in Primo via norm rules.    
 
 * Mike H. will need to develop mapping from Solr into PNX, and resource types need to be explicitly mapped to corresponding fields in BobCat, e.g., geo-spatial data and NGO reports. 
 
