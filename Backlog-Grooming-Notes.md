@@ -12,23 +12,22 @@
 
 * We need to talk more with Corey and Mike about what, if any, of the old Primo-based Union Digital Catalog norm rules can be re-purposed for Ichabod. We're inviting Mike and Corey to a backlog grooming session in two weeks.  
 
-* We're mindful that one of the down sides of managing norm rules in Primo is the lack of programmatic access (given forced web interface and Oracle restrictions). Eric Nord at Brigham Young University (BYU) has accomplished something interesting in this regard (doing all of his XML normalization in a locally-managed MySQL database, before mapping fields 1:1 to PNX), and we should consult with them at some point.
+* We're mindful that one of the down sides of managing norm rules in Primo is the lack of programmatic access (given forced web interface and Oracle restrictions). Eric Nord at Brigham Young University (BYU) has accomplished something interesting in this regard (doing all of his XML normalization in a locally-managed MySQL database, before mapping fields 1:1 to PNX), and we should consult with him at some point.
 
-* User story about standardizing display fields in Ichabod (assigned to Daniel? [1]) is less urgent if we decide to have primary access through Primo (for now).
+* User story about standardizing display fields in Ichabod (assigned to Daniel? [2]) is less urgent if we decide to have primary access through Primo (for now).
 
 * We still need to do a sprint on authentication and metadata editing (scheduled for Thursday, Oct. 9th.)
 
-* Esha is pulling AWDL metadata from Aleph.  Will that create duplicates in Primo (i.e., Aleph records already piped to Primo to which we're adding same set of records piped via Ichabod)? Do we want to remove the pre-existing records from Aleph first?  Do we want to just see how they get deduped/merged? 
+* Esha is pulling AWDL metadata from Aleph.  Will that create duplicates in Primo (i.e., Aleph records already piped to Primo to which we're adding same set of records now via Ichabod)? Do we want to remove the pre-existing records from Aleph first?  Do we want to just see how they get deduped/merged? Or perhaps, since Dawn Gross is leaving NYU and won't be available for consulting, HIDVL would be a better test case than AWDL.  HIDVL is also cataloged in Aleph, through DMD is initially submitted through an old DMD input form.
 
-* Since Dawn Gross is leaving NYU and won't be available to consult with, would HIDVL be a better test case than AWDL? HIDVL is also cataloged in Aleph, through indirectly using an old DMD input form.
-
-* In general, could we do more with MARC data in Ichabod? What about a workflow that sends metadata from Aleph to Ichabod for augmentation, and then sends it from there to Primo? Remember that Blacklight was designed specifically with MARC in mind. 
+* In general, could we do more with MARC metadata in Ichabod? What about a workflow that sends metadata from Aleph to Ichabod for augmentation, and then sends it from there to Primo? Remember that Blacklight was designed specifically with MARC in mind. 
 
 * Daniel will look into ways of exporting to WorldCat independently of Aleph, in cases where Ichabod or Primo becomes a repository of record.  Allen Jones mentioned the Digital Collections Gateway where one can automate OAI harvests into WorldCat [3]. 
 
-[1] https://www.pivotaltracker.com/story/show/73889788
 
-[2] http://bobcatdev.library.nyu.edu/primo_library/libweb/action/search.do?vid=NS2
+[1] http://bobcatdev.library.nyu.edu/primo_library/libweb/action/search.do?vid=NS2
+
+[2] https://www.pivotaltracker.com/story/show/73889788
 
 [3] https://oclc.org/digital-gateway/gettingstarted.en.html
 
