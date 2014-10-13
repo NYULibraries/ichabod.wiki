@@ -24,6 +24,7 @@ We talked about the upcoming All-Staff Meeting (Thursday, November 13th) and tha
 [7] https://www.pivotaltracker.com/story/show/67620670
 
 [8] https://oclc.org/digital-gateway.en.html
+
 [9] https://www.pivotaltracker.com/story/show/80297254
 
 [10] https://www.pivotaltracker.com/story/show/80298428
