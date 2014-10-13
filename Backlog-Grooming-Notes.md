@@ -1,3 +1,26 @@
+## 10/8/14
+* Archive-It automatically extracts metadata such as snapshot date stamps, collection names, and site URLs. Other elements like subject terms and composer names would need to be added by a subject specialist or cataloger. Kent is looking to enrich metadata for his "New York University Archive of Contemporary Composers Websites" [1], and we suggested that he add them directly to Ichabod rather than Archive-It since the Archive-It harvesting API is undocumented and possibly unstable. We haven't yet completed the user story on Grouper-based editing authorization, but we still have the ability to assign permissions to specific groups on specific resource sets, so we can give Kent (or his proxies) permission to edit anything coming from ArchiveIt. We added a chore to this effect [3]. Also, Kate is close to finishing her story on metadata editing through the Ichabod UI [4], so that option should be available soon.
+
+* We assigned a new chore to Corey: "Look at NLP [Natural Language Processing] options for cleaning data as it comes into Ichabod and write a report describing the options, along with a recommendation as to which method is best. (2 weeks)" [5]. We're wondering if anything presented at Hydra Connect is worth considering, e.g., Corey's notes mentioned a BPLGeo gem [6], which he describes as similar to his proposed Open Refine workflows. Also, what kind of tools is DPLA (or Europeana) using? And is data refinement integral to Ichabod or is it a service that Ichabod hands off to and receives back? There's a related user story in the icebox about using NLP on FDA abstracts [7], but we probably need more user stories for other uses of data refinement and NLP.
+Regarding the projected need to synchronize certain Ichabod resource sets with WorldCat independently of Aleph, Dawn Lawson has confirmed that NYU has an OCLC digital collection gateway [8] account, and Carol confirmed that this account ("zyuadmin") is linked with DLTS. The Gateway relies on OAI-PMH, so we'd need to consider how to serialize OAI-PMH records out of Ichabod, if we want to go this route.
+The "Language" field is being populated inconsistently, depending on resource set. This undermines the usability of that facet/filter, looks bad when presenting Ichabod to sponsors and public services colleagues; it also makes it harder for the Primo Admin to provide single mapping rule from Ichabod to BobCat. We added a user story acceptance criterion to make sure that records with a language field contain a valid ISO code [9]. There's a Hydra or Blacklight gem that can convert the codes to more human-readable text strings, but that can be done later if/as desired.
+
+* We also considered that some resources are non-linguistic, e.g., visual images, sound recordings, numeric data sets, and so we created new user story in the icebox to accommodate those [10]
+We talked about the upcoming All-Staff Meeting (Thursday, November 13th) and that Strategic Initiative 4.3 plus Ichabod will be featured as a table topic. Daniel asked if the Hydra Connect poster would be a good visual aid. Carol thought it might be overly technical for some participants. Daniel's assigned to lead the table discussion, but Carol suggested that she and other Ichabod project members could participate so that we can represent different aspects of the project and make it easier to pick a different table for the first or second session.
+
+[1] https://www.archive-it.org/collections/4049/
+[2] https://www.pivotaltracker.com/story/show/75974276
+[3] https://www.pivotaltracker.com/story/show/80295342
+[4] https://www.pivotaltracker.com/story/show/73054952
+[5] https://www.pivotaltracker.com/story/show/80299798
+[6] https://github.com/projecthydra-labs/Bplgeo
+[7] https://www.pivotaltracker.com/story/show/67620670
+[8] https://oclc.org/digital-gateway.en.html
+[9] https://www.pivotaltracker.com/story/show/80297254
+[10] https://www.pivotaltracker.com/story/show/80298428
+[edit] 10/1/14
+
+
 ## 10/1/14
 
 * Barnaby, Scot, Carol and Daniel discussed the need for a clear statement on Ichabod's goals. This need is reflected in calls for a product workshop, questions Carol and Daniel are receiving from various quarters, and the fact that a Strat Initiative report/recommendation is expected at the end of this calendar year.  We think the short term goal should be to get all of Ichabod content piped into Primo, i.e., the BobCat "Books & More" tab. A longer term goal could be to build advanced aggregation, normalization, and remediation functionality directly into the Hydra stack, but at the moment we lean heavily on Primo for normalization, deduping, FRBRizing, etc. Scot reminded us that some normalization can also be handled at the Solr level. 
