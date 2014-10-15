@@ -1,3 +1,18 @@
+## 
+
+===10/15/14===
+
+With Mike Haag as our special guest, we focused mostly on the "Ichabod collections in Bobcat" user story [1], and options for ingesting Ichabod metadata into Primo. The plan so far is for Mike to retrieve a complete record set (currently n < 2,000) from Ichabod's HTTP JSON response. Mike would want to pay special attention to the fields with "desc_" prefix and "tesim" (?) suffix, i.e., the fields corresponding to NYU Core. In order to capture collection names, he'll also need the "collection" field, which is not (yet?) included in NYU Core.  
+
+Over the next four weeks, Mike will experiment with transformation, ingest, and normalization. He'll need to convert Ichabod data into a format that Primo can process (e.g., JSON -> XML/OAI-PMH, perhaps with something like catmandu? [2]).
+
+Carol tried to enter a new user story in for implementing Hydra's OAI PMH endpoint, but PivotalTracker wouldn't save it for some reason. We hope she'll try again later. We had a bit of a debate on whether this would represent wasted effort, since Mike will be working with the JSON output for the time being. We decided that we can leave the story in the backlog, and when someone has the time and inclination, they can take a look and see how much effort is involved. Then, if it turns out to be fast and easy, it might be worth activating the endpoint even if we don't use it right away. 
+
+[1] https://www.pivotaltracker.com/story/show/66549904
+
+[2]  http://librecat.org/catmandu/2013/06/21/catmandu-cheat-sheet.html
+
+
 ## 10/8/14
 Archive-It automatically extracts metadata such as snapshot date stamps, collection names, and site URLs. Other elements like subject terms and composer names would need to be added by a subject specialist or cataloger. Kent is looking to enrich metadata for his "New York University Archive of Contemporary Composers Websites" [1], and we suggested that he add them directly to Ichabod rather than Archive-It since the Archive-It harvesting API is undocumented and possibly unstable. We haven't yet completed the user story on Grouper-based editing authorization, but we still have the ability to assign permissions to specific groups on specific resource sets, so we can give Kent (or his proxies) permission to edit anything coming from ArchiveIt. We added a chore to this effect [3]. Also, Kate is close to finishing her story on metadata editing through the Ichabod UI [4], so that option should be available soon.
 
