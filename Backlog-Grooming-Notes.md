@@ -1,6 +1,4 @@
-## 
-
-===10/15/14===
+## 10/15/14
 
 With Mike Haag as our special guest, we focused mostly on the "Ichabod collections in Bobcat" user story [1], and options for ingesting Ichabod metadata into Primo. The plan so far is for Mike to retrieve a complete record set (currently n < 2,000) from Ichabod's HTTP JSON response. Mike would want to pay special attention to the fields with "desc_" prefix and "tesim" (?) suffix, i.e., the fields corresponding to NYU Core. In order to capture collection names, he'll also need the "collection" field, which is not (yet?) included in NYU Core.  
 
