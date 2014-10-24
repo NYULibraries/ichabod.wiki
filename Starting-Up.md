@@ -32,8 +32,8 @@ $ bundle exec rake jetty:start
 ```
 After waiting for a few seconds, (for Jetty) run
 ``` sh
-$ bundle exec rake ichabod:load['ingest/sdr.xml','sdr']
-$ bundle exec rake ichabod:load["./ingest/stern.xml","fda"]
+$ bundle exec rake ichabod:load['spatial_data_repository','./ingest/sdr.xml']
+$ bundle exec rake ichabod:load['faculty_digital_archive','./ingest/stern.xml']
 ```
 Finally get rails server running
 ``` sh
