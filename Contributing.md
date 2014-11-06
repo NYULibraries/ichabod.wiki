@@ -5,6 +5,10 @@ We encourage the following for getting enhancements/fixed incorporated into Hydr
 2. Report bugs on GitHub Issues
 3. Fork the repo and submit a pull request on GitHub, bonus points for increasing the testing coverage
 
+## Code Style
+We want our code to conform to a particular style so that developers can easily understand, review,
+and work with/on each other's code.  We follow this [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide).
+
 ## Testing
 [We](https://coveralls.io/r/NYULibraries/ichabod)
 [love](https://coveralls.io/r/NYULibraries/nyulibraries-assets)
