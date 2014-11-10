@@ -1,3 +1,18 @@
+## 11/9/14
+
+Present: Barnaby, Carol, Daniel
+
+This isn't exactly related to backlog grooming, but we talked about the upcoming All-Staff meeting, and about keeping the hand-out to a single page. Probably just bullet points on one side; diagram on the other. For the diagram, we should consider color coding features that have already been realized vs. those projected for the future. Also add a descriptive title to the diagram, and leave off the other illustrations.
+We also talked about the fact that Scott's moved on from NYU (except for some limited consulting hours), and that Web Services will need to focus a lot of their time on upgrading authentication code. They also need to spend time on the new Finding Aids discovery portal and redesigned library website, So their availability for working on Ichabod will be more limited, but Barnaby is willing and able to continue as scrum master. Barnaby noted that Yale is using ArchiveSpace as its discovery portal. Not sure how appealing that option is for NYU.
+Carol reminded us that Alberto is working on the Masses user story, Carol finished her authorization workflow chore. Grouper is on hold.
+
+We added a user story to filter Ichabod results by (numeric) datasets [1], e.g., National Sample Survey,
+
+and added a stub Epic for Allen Jones' interest in enriching SFX and Aleph data with additional match points to aid dedup/merge in Primo [2]
+
+[1] https://www.pivotaltracker.com/n/projects/1025368/stories/81297478
+[2] https://www.pivotaltracker.com/n/projects/1025368/epics/1503074
+
 ## 10/15/14
 
 Present: Barnaby, Carol, Daniel, Scot, Mike H.
