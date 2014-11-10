@@ -8,11 +8,10 @@ We also talked about the fact that Scott's moved on from NYU (except for some li
 
 Carol reminded us that Alberto is working on the Masses user story, Carol finished her authorization workflow chore. Grouper is on hold.
 
-We added a user story to filter Ichabod results by (numeric) datasets [1], e.g., National Sample Survey,
-
-and added a stub Epic for Allen Jones' interest in enriching SFX and Aleph data with additional match points to aid dedup/merge in Primo [2]
+We added a user story to filter Ichabod results by (numeric) datasets [1] and added a stub Epic for Allen Jones' interest in enriching SFX and Aleph data with additional match points to aid dedup/merge in Primo [2]
 
 [1] https://www.pivotaltracker.com/n/projects/1025368/stories/81297478
+
 [2] https://www.pivotaltracker.com/n/projects/1025368/epics/1503074
 
 ## 10/15/14
