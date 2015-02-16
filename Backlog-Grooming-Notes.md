@@ -1,1 +1,251 @@
-Moving notes over to Confluence: http://wiki.library.nyu.edu/display/Ichabod/Backlog+Grooming+Notes
+Moved notes over to Confluence: http://wiki.library.nyu.edu/display/Ichabod/Backlog+Grooming+Notes, but now, based on popular demand, moving them back to GitHub, below: 
+
+12/3/14
+It was just Carol and Daniel this time.
+
+We reminded ourselves to hold off on the generic loader story [0] until we have a discussion led by Kate (cf. [1]).
+
+We noted that Ichabod and BobCat Dev are out of sync. Mike's Nov. 13 JSON ingest was a one-off, and more collections have been added to Ichabod since then. Daniel offered to follow up with Mike about a new JSON ingest, and also to follow up with him and Corey about setting up the Blacklight OAI endpoint [2]. (NOTE: When Daniel later asked Mike about level-of-effort involved, Mike replied that the bottleneck was having to page through maximum 100 JSON results at a time. So then, at Sprint Planning, Daniel asked if we could bump up the maximum number of retrieved records per page to 2,000. After some discussion, a consensus emerged that while technically feasible, it’s probably not wise since the default limit is a throttle that safeguards performance and system stability.)
+
+We considered if either of Allen Jones's user stories [3] are worth reviewing at this point. They involve metadata enrichment, however, for which we don't yet have a workflow, so better to wait for more discussion on Ichabod architecture and long-term strategy.
+
+Things are slowing down as we approach the end of the year, and also because some of us are working simultaneously on Finding Aid Portal user stories. So we don't expect a lot of new development in December. We did create a few stories on adding new collections, though, on the assumption that they’re fairly straightforward.
+
+We looked at some Rosie the Riveter data in Ichabod and noticed that there's not much detail there to identify the resource (e.g., search on "Jerre Kalbas"; the full view includes just title and handle). Curators have requested the first 80 characters of a summary note, along with the name of the collection. These fields are being indexed and displayed in BobCat Dev, so they are being passed through Ichabod. Also, we noted that the original records include thumbnail images [4], so we decided to add a user story to carry those images in to Ichabod [5].
+
+We noted that this Thursday would be last sprint planning session of the month.
+
+[0] https://www.pivotaltracker.com/story/show/82229020
+
+[1] https://www.pivotaltracker.com/story/show/83955024
+
+[2] https://www.pivotaltracker.com/story/show/80775522
+
+[3] https://www.pivotaltracker.com/epic/show/1503074
+
+[4] http://dlib.nyu.edu/rosie/interviews
+
+[5] https://www.pivotaltracker.com/story/show/83851656
+
+
+
+11/26/14
+This is a combined summary of notes from the past few weeks.
+
+We've had multiple discussions about the future direction of Ichabod prompted by the recent All Staff table topic discussion, the drafting of a report on the Strat 43 initiative, and the fact that our scrum master, Scot, has left NYU (except for some consulting work).
+
+With Scot gone, Barnaby stepped in as scrum master. This could only be temporary, though, since he needs to focus his efforts (for now) on other strategic initiatives such as the library website redesign and the new special collections discovery portal. So Esha volunteered to take on this role moving forward. In addition to leading scrums and sprints, she will meet weekly with Daniel and Carol to review user stories and help develop acceptance criteria.  
+
+We extended an open invitation to Corey to attend this as well, given the need for more strategic thinking around NYU-Core implementation. For example, Corey wrote on the PR 103 comment thread [2], " Related to the "collection" conversation we had the other day, RDF would want us to think of the "value" of language as a complex object rather than a literal value. Then it can have a URI, a preferred label, an ISO label, and other possible properties ...." He also recommended that we "start preserving our "sourceResource" as part of the resource set parsing process. This doesn't need to be as a metadata datastream, but perhaps we could capture it as a binary datastream. This way, we can stuff the original data in there whatever the format: json from an api, xml, csv, rdf, marc, mods, solr, etc." We want to make sure to capture these insights and suggestions, and work them into our user stories.
+
+We've also discussed the review of pull requests, since Barnaby is currently unavailable for that role. We can distribute this responsibility more broadly among Ichabod developers. I believe Joe volunteered, though, to take a lead role in ensuring overall integrity of the code base. [Joe: Please correct me if I'm wrong]
+
+We have submitted a new 'collection object' epic to PivotalTracker: "As a curator, I want Ichabod to organize my data into collections, so that I can manage the resources at that level." [3]. This epic supports several user stories, including the need to keep a set of records suppressed during metadata review, the need to assign editing permissions at the collection level, and the need for inheritance from collection descriptions item descriptions (e.g., for collection names and access rights), 
+
+
+
+[1] https://www.pivotaltracker.com/story/show/80297254
+
+[2] https://github.com/NYULibraries/ichabod/pull/103#issuecomment-63650928
+
+[3] https://www.pivotaltracker.com/epic/show/1528458
+
+11/9/14
+
+Present: Barnaby, Carol, Daniel
+
+This isn't exactly related to backlog grooming, but we talked about the upcoming All-Staff meeting, and about keeping the hand-out to a single page. Probably just bullet points on one side; diagram on the other. For the diagram, we should consider color coding features that have already been realized vs. those projected for the future. Also add a descriptive title to the diagram, and leave off the other illustrations.
+
+We also talked about the fact that Scott's moved on from NYU (except for some limited consulting hours), and that Web Services will need to focus a lot of their time on upgrading website authentication code. They also need to spend time on the new Finding Aids discovery portal and redesigned library website, So their availability for working on Ichabod will be more limited, but Barnaby is willing and able to continue as scrum master. Barnaby noted that Yale is using ArchiveSpace as its discovery portal. Not sure how appealing that option is for NYU.
+
+Carol reminded us that Alberto is working on the Masses user story, Carol finished her authorization workflow chore. Grouper is on hold.
+
+We added a user story to filter Ichabod results by (numeric) datasets [1] and added a stub Epic for Allen Jones' interest in enriching SFX and Aleph data with additional match points to aid dedup/merge in Primo [2]
+
+[1] https://www.pivotaltracker.com/n/projects/1025368/stories/81297478
+
+[2] https://www.pivotaltracker.com/n/projects/1025368/epics/1503074
+
+10/15/14
+Present: Barnaby, Carol, Daniel, Scot, Mike H.
+
+With Mike Haag as our special guest, we focused mostly on the "Ichabod collections in Bobcat" user story [1], and options for ingesting Ichabod metadata into Primo. The plan so far is for Mike to retrieve a complete record set (currently n < 2,000) from Ichabod's HTTP JSON response. Mike would want to pay special attention to the fields with "desc_" prefix and "tesim" (?) suffix, i.e., the fields corresponding to NYU Core. In order to capture collection names, he'll also need the "collection" field, which is not (yet?) included in NYU Core.
+
+Over the next four weeks, Mike will experiment with transformation, ingest, and normalization. He'll need to convert Ichabod data into a format that Primo can process (e.g., JSON -> XML/OAI-PMH, perhaps with something like catmandu? [2]).
+
+Carol tried to enter a new user story in for implementing Hydra's OAI PMH endpoint, but PivotalTracker wouldn't save it for some reason. We hope she'll try again later. We had a bit of a debate on whether this would represent wasted effort, since Mike will be working with the JSON output for the time being. We decided that we can leave the story in the backlog, and when someone has the time and inclination, they can take a look and see how much effort is involved. Then, if it turns out to be fast and easy, it might be worth activating the endpoint even if we don't use it right away.
+
+[1] https://www.pivotaltracker.com/story/show/66549904
+
+[2] http://librecat.org/catmandu/2013/06/21/catmandu-cheat-sheet.html
+
+10/8/14
+Archive-It automatically extracts metadata such as snapshot date stamps, collection names, and site URLs. Other elements like subject terms and composer names would need to be added by a subject specialist or cataloger. Kent is looking to enrich metadata for his "New York University Archive of Contemporary Composers Websites" [1], and we suggested that he add them directly to Ichabod rather than Archive-It since the Archive-It harvesting API is undocumented and possibly unstable. We haven't yet completed the user story on Grouper-based editing authorization, but we still have the ability to assign permissions to specific groups on specific resource sets, so we can give Kent (or his proxies) permission to edit anything coming from ArchiveIt. We added a chore to this effect [3]. Also, Kate is close to finishing her story on metadata editing through the Ichabod UI [4], so that option should be available soon.
+
+We assigned a new chore to Corey: "Look at NLP [Natural Language Processing] options for cleaning data as it comes into Ichabod and write a report describing the options, along with a recommendation as to which method is best. (2 weeks)" [5]. We're wondering if anything presented at Hydra Connect is worth considering, e.g., Corey's notes mentioned a BPLGeo gem [6], which he describes as similar to his proposed Open Refine workflows. Also, what kind of tools is DPLA (or Europeana) using? And is data refinement integral to Ichabod or is it a service that Ichabod hands off to and receives back from? There's a related user story in the icebox about using NLP on FDA abstracts [7], but we probably need more user stories for other uses of data refinement and NLP.
+
+Regarding the projected need to synchronize certain Ichabod resource sets with WorldCat independently of Aleph, Dawn Lawson has confirmed that NYU has an OCLC digital collection gateway [8] account, and Carol confirmed that this account ("zyuadmin") is linked with DLTS. The Gateway relies on OAI-PMH, so we'd need to consider how to serialize OAI-PMH records out of Ichabod, if we want to go this route.
+
+The "Language" field is being populated inconsistently, depending on resource set. This undermines the usability of that facet/filter, looks bad when presenting Ichabod to sponsors and public services colleagues; it also makes it harder for the Primo Admin to provide single mapping rule from Ichabod to BobCat. We added a user story acceptance criterion to make sure that records with a language field contain a valid ISO code [9]. There's a Hydra or Blacklight gem that can convert the codes to more human-readable text strings, but that can be done later if/as desired. We also considered that some resources are non-linguistic, e.g., visual images, sound recordings, numeric data sets, and so we created new user story in the icebox to accommodate those [10]
+
+We talked about the upcoming All-Staff Meeting (Thursday, November 13th) and that Strategic Initiative 4.3 plus Ichabod will be featured as a table topic. Daniel asked if the Hydra Connect poster would be a good visual aid. Carol thought it might be overly technical for some participants. Daniel's assigned to lead the table discussion, but Carol suggested that she and other Ichabod project members could participate so that we can represent different aspects of the project and make it easier for any of us to pick a different table for the first or second session.
+
+[1] https://www.archive-it.org/collections/4049/
+
+[2] https://www.pivotaltracker.com/story/show/75974276
+
+[3] https://www.pivotaltracker.com/story/show/80295342
+
+[4] https://www.pivotaltracker.com/story/show/73054952
+
+[5] https://www.pivotaltracker.com/story/show/80299798
+
+[6] https://github.com/projecthydra-labs/Bplgeo
+
+[7] https://www.pivotaltracker.com/story/show/67620670
+
+[8] https://oclc.org/digital-gateway.en.html
+
+[9] https://www.pivotaltracker.com/story/show/80297254
+
+[10] https://www.pivotaltracker.com/story/show/80298428
+
+10/1/14
+* Barnaby, Scot, Carol and Daniel discussed the need for a clear statement on Ichabod's goals. This need is reflected in calls for a product workshop, questions Carol and Daniel are receiving from various quarters, and the fact that a Strat Initiative report/recommendation is expected at the end of this calendar year. We think the short term goal should be to get all of Ichabod content piped into Primo, i.e., the BobCat "Books & More" tab. A longer term goal could be to build advanced aggregation, normalization, and remediation functionality directly into the Hydra stack, but at the moment we lean heavily on Primo for normalization, deduping, FRBRizing, etc. Scot reminded us that some normalization can also be handled at the Solr level.
+
+* Scot mentioned a much simplified BobCat search UI in development for TNS [1], where the number of tabs is reduced, and metadata from SFX (articles) and Metalib (databases) are folded into the Books & More tab. One of the remaining tabs (current "Articles and Databases"?) could be re purposed for EDS.
+
+
+* Are we ready to send metadata from Ichabod to Primo? Do we want to use the Solr API or build an Ichabod API? Note that Some Ichabod fields are not indexed in Solr, e.g., the resource download URL and instructions. So if API is from Solr, Mike would need to add such fields in Primo via norm rules.
+
+* Mike H. will need to develop mapping from Solr into PNX, and resource types need to be explicitly mapped to corresponding fields in BobCat, e.g., geo-spatial data and NGO reports.
+
+* We need to talk more with Corey and Mike about what, if any, of the old Primo-based Union Digital Catalog norm rules can be re-purposed for Ichabod. We're inviting Mike and Corey to a backlog grooming session in two weeks.
+
+* We're mindful that one of the down sides of managing norm rules in Primo is the lack of programmatic access (given forced web interface and Oracle restrictions). Eric Nord at Brigham Young University (BYU) has accomplished something interesting in this regard (doing all of his XML normalization in a locally-managed MySQL database, before mapping fields 1:1 to PNX), and we should consult with him at some point.
+
+* User story about standardizing display fields in Ichabod (assigned to Daniel? [2]) is less urgent if we decide to have primary access through Primo (for now).
+
+* We still need to do a sprint on authentication and metadata editing (scheduled for Thursday, Oct. 9th.)
+
+* Esha is pulling AWDL metadata from Aleph. Will that create duplicates in Primo (i.e., Aleph records already piped to Primo to which we're adding same set of records now via Ichabod)? Do we want to remove the pre-existing records from Aleph first? Do we want to just see how they get deduped/merged? Or perhaps, since Dawn Gross is leaving NYU and won't be available for consulting, HIDVL would be a better test case than AWDL. HIDVL is also cataloged in Aleph, through DMD is initially submitted through an old DMD input form.
+
+* In general, could we do more with MARC metadata in Ichabod? What about a workflow that sends metadata from Aleph to Ichabod for augmentation, and then sends it from there to Primo? Remember that Blacklight was designed specifically with MARC in mind.
+
+* Daniel will look into ways of exporting to WorldCat independently of Aleph, in cases where Ichabod or Primo becomes a repository of record. Allen Jones mentioned the Digital Collections Gateway where one can automate OAI harvests into WorldCat [3].
+
+
+[1] http://bobcatdev.library.nyu.edu/primo_library/libweb/action/search.do?vid=NS2
+
+[2] https://www.pivotaltracker.com/story/show/73889788
+
+[3] https://oclc.org/digital-gateway/gettingstarted.en.html
+
+
+9/3/14
+Considering current availability and work pattern of developers, we discussed switching from Scrum to a different type of agile management that maybe counts as "Kanban" [1].This would mean less focus on sprint planning, and more freedom to pick off user stories as project members are available. We would continue to have regular scrum meetings.
+
+Carol mentioned that Alberto is back from Hydra camp and might be able to take on a user story after a few weeks.
+
+We agreed that any story that begins with "As a developer" should be changed from a Feature-type story to a Chore.
+
+Daniel mentioned that Carolina is leaving NYU, so we reassigned her active story to Barnaby and Scot: "As a GIS cataloger I want to be able to log in so that I can create/update/delete metadata for GIS records."[2] We added a new task to add Daniel and Carol as 'GIS catalogers' so they could test and accept the ability to log-in in through this designated role.
+
+We moved two stories from the freezer to the backlog.
+
+We discussed the need for consistent behavior of hyperlinks. E.g., when you click on Rosy the Riveter collection link, should it redirect search within Ichabod, or take you to the collection description page in Drupal? (cf. [3])
+
+Carol volunteered for the Grouper workflow chore
+
+We discussed whether we need a chore for an API document that can be read by a developer. E.g., how to get data out of Ichabod and into Primo. (In addition to the chore for actually implementing the API?)
+
+[1] http://en.wikipedia.org/wiki/Kanban_(development)
+
+[2] https://www.pivotaltracker.com/story/show/70441694
+
+[3] https://www.pivotaltracker.com/story/show/78290270
+
+8/13/14
+We're still focused on getting a beta environment set up and adding more collections. We have pretty much the user stories we need for the beta instance (tagged 'beta release', e.g., [2]). For added collections, we defrosted and assigned acceptance criteria for stories on web archives [3] and research guides [4], and confirmed that Kate is still working on the FDA NGO story [5].
+
+Daniel said he still wants to collect more user stories for web archives. We have several good ones in PivotalTracker, but all were all submitted by the Avery Fisher Center. He said he would reach out to Nancy Cricco, Tim Johnson, and Chela Weber, and ask them to review the current stories (tagged "Websites" in PivotalTracker) and submit others if and as needed. [BTW, one thing that becomes more obvious when the Avery Fisher stories are viewed side-by-side, is their desire to have all composer names indexed in Ichabod, but have Ichabod link back only to the collection-level page in archive.org (e.g., [6] and [7]). This adds a certain complexity that needs to be considered by Ichabod developers, namely, as one story suggests: "As a curator of an NYU Library web archive, I want an automated mechanism that will update the BobCat database whenever a new named entity is added to the archive landing page, so that, e.g., a BobCat author search for an added personal name will include the web archive landing page in the search result" [8].]
+
+For the collection stories that we just brought in, we wanted to be sure that sufficient metadata were already available for harvesting, and that we wouldn't need to rely on full text indexing. E.g., is there something there that maps to NYU-Core 'type' or language? In the acceptance criteria, though, we ended up just specifying the the creator name element for websites, and the title element for research guides.
+
+Daniel expressed his concern about consistent application of value vocabularies for the 'type' element, and wondered if we should be using registered terms from the Open Metadata Registry. [He was thinking about the linked data RDA vocabularies for content, media, and carrier [9,10,11] but perhaps DCMI 'type' values [12] are granular enough?]
+
+We discussed our assumption (i.e,. as our 'minimum viable product') that Ichabod's contents will be piped into the Books and More tab. But Scot mentioned recent a Finding Aids Portal user story from Chela, namely, "I want to limit to digital format so I can work from home," and we recognize that this is hard to achieve in Primo, i.e., our current Books & More tab. So here's a compelling case for a dedicated discovery portal for digital collections, especially if it allows us to assign multiple types to individual resources, e.g., 'digital object' *and* 'finding aid', and avoids the dedup/merging that can interfere with filtering and faceting by type. Carol mentioned that there is already an issue in Primo with AWDL digital texts conflating with their physical counterparts, and not being discoverable by type. Scot mentioned that Allen is trying to avoid a similar problem with MARCit by assigning SFX e-journals a unique resource type. Ichabod does not impose a single resource type (and does not apply dedud/merge) so one could assign as many terms as needed.
+
+We agreed that we still want to hold an "Ichabod Product Workshop", but it needs to be rescheduled.
+
+Carol mentioned that AWDL is currently managed in Aleph, and might better be managed in Ichabod (for reasons mentioned above, i.e,. to avoid mutually exclusive type assignment and dedup/merge as it gets piped into Primo).
+
+That raised the question of why and when KARMS considers Aleph the metadata repository of choice. Daniel suggested three main criteria:
+
+* Authority control (e.g., for consistency of access points and thesaural browsing)
+
+* Inventory control (e.g., for status-tracking physical items)
+
+* Fiscal control (e.g., for submitting orders, managing budgets, tracking invoices)
+
+How do these roles relate to Ichabod? Aleph is currently our best bet for authority control. In the long term, though, we we need something scalable across multiple repositories. [And work's being done in the Hydra community to support a broader solution, e.g., the "Question Authority" Ruby gem [13].) Aleph Inventory control is primarily used for physical collections, so most likely not a factor for digital collections in Ichabod. I doubt we'd want or need to reproduce fiscal control outside of Aleph, so certain kinds of e-book collections, e.g., Academic Press titles, that require title-by-title invoicing will likely continue in Aleph, and, therefore, their descriptive metadata will likewise continue to be stored in Aleph (versus, say, Ichabod).]
+
+[For easier future reference, I'm also posting my notes on the github wiki [14]].
+
+Daniel
+
+[1] http://guide.agilealliance.org/guide/backlog-grooming.html 
+[2] https://www.pivotaltracker.com/story/show/73890534 
+[3] https://www.pivotaltracker.com/story/show/67578010 
+[4] https://www.pivotaltracker.com/story/show/67209752 
+[5] https://www.pivotaltracker.com/story/show/73888330 
+[6] https://www.pivotaltracker.com/story/show/67578010 
+[7] https://www.pivotaltracker.com/story/show/68319844 
+[8] https://www.pivotaltracker.com/story/show/68322322 
+[9] http://metadataregistry.org/concept/list/page/1/vocabulary_id/45.html 
+[10] http://metadataregistry.org/concept/list/vocabulary_id/46.html 
+[11] http://metadataregistry.org/concept/list/vocabulary_id/37.html 
+[12] http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=elements#H7 
+[13] https://github.com/projecthydra-labs/questioning_authority 
+[14] https://github.com/NYULibraries/ichabod/wiki/Backlog-Grooming-Notes
+
+
+8/1/14
+We prepared for the Sprint Planning meeting on Thursday by pulling new stories from the icebox into the backlog and formulating acceptance criteria. As mentioned in my previous set of notes, the priorities right now are setting up the production beta instance and getting more collections indexed (starting with NGO PDFs and Rosy the Riveter).
+
+We reminded ourselves that we're still assuming that Ichabod metadata will find their way into Primo. But that'a future user story.[1]
+
+We created a new user story about CRUD permissions management [2], but left it in the icebox. We reminded ourselves that Grouper is appealing because it provides a a UI and is portable (e.g., not just tied to Fedora, can also be used with R*).
+
+Scot mentioned that he, Barnaby, and Corey would be discussing the Ichabod technology stack on Thursday.
+
+We discussed SSL certificates and that Ryan should be able to request as many as needed from University ITS.
+
+We talked about the Production Solr story [3] and whether we'd want to use DLTS's ITS-hosted Solr server or WebSolr, or something else.
+
+Scot volunteered to add 'tasks' to the newly-defrosted user stories.
+
+I think that's pretty much it, other than what's captured in PivotalTracker. Hope it's helpful. Let me know if you have questions.
+
+[1] https://www.pivotaltracker.com/story/show/66549904 
+[2] https://www.pivotaltracker.com/story/show/75974276 
+[3] https://www.pivotaltracker.com/story/show/73890768
+
+
+7/23/14
+We noted that several Ichabod members are tied up with Primo upgrades and not able to re-engage with Ichabod until Tuesday.
+
+We determined that all Current stories have been assigned complexity points and owners in PivotalTracker.
+
+We discussed and changed the label “metadata remediation” to “metadata CRUD”, since that seems a more accurate description of what’s involved. Remediation will come later as we explore tools like Open Refine.
+
+We discussed the story about adding new elements to NYU Core [1], noting that the goal is to get all of the ‘touch points’ into one place (vs. six?) in the Ichabod stack, and thereby make extensions easier to implement.
+
+We discussed the story about filtering on multiple collection facet values [2] and noted that this is more about Boolean intersections than unions, so possibly less complex to implement.
+
+We discussed the idea of a 1.5 hour session to look at Ichabod from a higher-level perspective, share ideas, assumptions, interests, as we move forward. (Scot mentioned this in today's scrum.) For example, to what extent is Ichabod to be a publishing platform, a discovery portal, and/or a metadata remediation tool? What does the minimal viable product look like? Scot will schedule a meeting time.
+
+- Daniel
+
+[1] https://www.pivotaltracker.com/story/show/71678786 
+[2] https://www.pivotaltracker.com/story/show/71324512
