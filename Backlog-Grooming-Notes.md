@@ -20,7 +20,7 @@ Someone asked if we could change the "Available Online" label in BobCat to "down
 
 Looking at Ichabod, we noticed that NYU Press open access books are receiving the format type "text" rather than "book", for example, for "Genders 22" (1995) and the "text" label is carrying over into BobCat. The discrepancy should be captured in a user story.  We also  noted the incorrect indicator of "(NYU access only)".
 
-We wanted to check if the NYU Press data loader is capturing unique identifiers like ISBN.
+We should add criteria to NYU Press open access books user story to include all metadata including ISBN and abstracts.
 
 We discussed whether patrons should be able to click through from BobCat back to Ichabod, or do we need more vetting of the Ichabod UI first. 
 
