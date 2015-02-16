@@ -1,4 +1,30 @@
+Back by popular demand, Backlog Grooming notes are again posted on the GitHub wiki, below: 
+
+### 1/28/15
+
+This meeting was dedicated to UX issues. In attendance were Daniel, Carol K., Corey, Barnaby, Nadaleen and Laura Henze.
+
+We started by looking at the LION geospatial data resource (from New York City Dept. of City Planning) in BobCat Dev, originally cataloged in the SDR.  Nadaleen noticed the format type "geospatial data" (without icon),  asked about the breakdown between geographic data and numeric data  types, and whether it would be possible to have a more hierarchical display of resource types. This is not an option in Primo, but may be an option in BlackLight i.e., if Ichabod were treated as its own discovery portal.
+
+We noticed that "geospatial data" was not showing up in the facets under "Resource Type." Corey explained that this was due to Primo using static types, and that he can help Mike update the appropriate mapping tables so that all Ichabod types are successfully mapped to Primo. 
+
+Daniel agreed to prepare a document defining resource type in Ichabod and distinguishing it from "genres", or other data elements.
+
+Daniel expressed concern about getting the format facets grouped and labeled properly. Nadaleen pointed out that only something like 0.1% of BobCat users actually click on facets. We don't know, though, how much this has to do with facets per se and how much has to do with our local implementation. 
  
+Clicking through the details page for LION, everyone was glad to see that  clicking the "Available Online" link correctly triggered a download of the actual data set. It required authentication, though. Perhaps only MapPluto should require authentication? We think Magellan is behind a firewall and is supposed to work through EZ Proxy. Do we need to discuss with Himanshu?  
+
+There was a question about "Additional Links," which currently opens a blank page, but is supposed to open the download Instructions page. We'll need to ask Mike to look into this and revise the Primo norm rules to capture the appropriate URL.
+
+Nadaleen or Laura asked if we could change the "Available Online" label in BobCat to "download" as it appears in Ichabod? And if we should include the file name in the link text and the file size in parentheses, after the link. We decided that this should be a user story in Ichabod first, which could then be inherited by BobCat downstream. Also, we need to review cases in which the current BobCat label should just be "Available Online" without the  indication that it's only for NYU patrons. It seems this can be managed by assigning restricted resources  to BWEB and other resources to WEB. 
+
+Looking at Ichabod, we noticed that NYU Press open access books are receiving the format type "text" rather than "book", for example, for "Genders 22" (1995) where the "text" label is carrying over into BobCat. The discrepancy should be captured in a user story.  We also  noted the incorrect indicator of "(NYU access only)".
+
+We wanted to check if the NYU Press data loader is capturing unique identifiers like ISBN.
+
+We also discussed whether patrons should be able to click through from BobCat back to Ichabod, or do we need more vetting of the Ichabod UI first. 
+
+And we asked ourselves if we need a chore to get more icons created for new resource types.
 
 ### 12/3/14
 It was just Carol and Daniel this time.
