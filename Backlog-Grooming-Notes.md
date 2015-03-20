@@ -1,4 +1,27 @@
-Back by popular demand, Backlog Grooming notes are again posted on the GitHub wiki, below: 
+
+### 3/5/15
+
+Present: Daniel and Carol
+
+Temporary slow-down in Ichabod is OK. There’s a lot going on with the Finding Aids portal, etc.
+
+Once scrum sessions are back on track, we can revisit issues surfaced at the 1/28/15 UX meeting [1].  e.g.,
+
+* “Fix the Primo ingest so that only ESRI collection materials say "NYU Only" and the others are marked as publicly available.” https://www.pivotaltracker.com/story/show/89614570
+
+* “Explicitly map Ichabod resource types to Primo resource types” https://www.pivotaltracker.com/story/show/87111758
+
+* “Change Primo normalization rules so that "Additional Links" contain the right URL (for ESRI, it's the download instructions.)” https://www.pivotaltracker.com/story/show/89614728
+
+* “Change resource type for NYU Press Open Access Books to "Book.”” https://www.pivotaltracker.com/story/show/89615484
+
+Daniel will be setting up meeting on Web archive harvesting with Carol, Kent, Tim Johnson, Don Mennerich, and anyone Don wants to bring with him. E.g., ingesting WARC files in their entirety. Need to send message about what's appearing in production. Need to get list of whom should be notified when new collection is added to production.
+
+New website for Indian Ocean books rolled out today [2]. PivotalTracker Icebox includes new story on discovery of Indian ocean postcards [3]. Ingestion in Ichabod could be happening in parallel [with digitization?]. Right now metadata is recorded in spreadsheet. We want a data loader to be able to import data in this kind of format. Kate is working on semi-generic CSV data loader.
+
+[1] https://github.com/NYULibraries/ichabod/wiki/Backlog-Grooming-Notes#12815
+[2] http://dlib.nyu.edu/indianocean/?page=1
+[3] https://www.pivotaltracker.com/story/show/88356576
 
 ### 1/28/15
 
