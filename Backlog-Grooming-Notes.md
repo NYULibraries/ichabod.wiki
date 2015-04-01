@@ -13,7 +13,7 @@ Once scrum sessions are back on track, we can revisit issues surfaced at the 1/2
 
 * “Change Primo normalization rules so that "Additional Links" contain the right URL (for ESRI, it's the download instructions.)” https://www.pivotaltracker.com/story/show/89614728
 
-* “Change resource type for NYU Press Open Access Books to "Book.”” https://www.pivotaltracker.com/story/show/89615484
+* “Change resource type for NYU Press Open Access Books from "Text" to "Book.”” https://www.pivotaltracker.com/story/show/89615484
 
 Daniel will be setting up meeting on Web archive harvesting with Carol, Kent, Tim Johnson, Don Mennerich, and anyone Don wants to bring with him. E.g., ingesting WARC files in their entirety. Need to send message about what's appearing in production. Need to get list of whom should be notified when new collection is added to production.
 
