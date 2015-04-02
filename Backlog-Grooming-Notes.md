@@ -18,6 +18,10 @@ Now that she's been through Hydra Camp, we'd like to start inviting Heidi to spr
 
 Some DLTS members will be attending the NE Regional Hydra meeting at Brown on May 7 [8]. Daniel is considering. Anyone else from KADD? Anyone from WebDev?
 
+We drafted a Hydra Partner letter of intent and shared it with Millman and Marty. They are discussing it with the Dean. 
+
+Our proposal to speak at the Open Repositories conference in Indianapolis [9] was accepted. The dates are June 8-11. 
+
 [1] https://www.pivotaltracker.com/story/show/91601928
 
 [2] https://www.pivotaltracker.com/story/show/71320818
@@ -34,6 +38,7 @@ Some DLTS members will be attending the NE Regional Hydra meeting at Brown on Ma
 
 [8] https://wiki.duraspace.org/x/yAUCB
 
+[9] http://www.or2015.net/
 
 ### 3/5/15
 
