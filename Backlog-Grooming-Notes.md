@@ -2,7 +2,7 @@
 
 Present: Daniel, Esha, Carol. 
 
-We drafted a new user story for getting more data out of the SDR and into Ichabod [1]. This is partly in response to certain colleagues' interest in GeoBlacklight, which we're not in a position to stand up now, but we can add DMD fields and use some of the workflow elements (e.g., the GeoBlacklight stylesheet) . 
+We drafted a new user story for getting more data out of the SDR and into Ichabod [1]. This is partly in response to certain colleagues' interest in GeoBlacklight, which we're not in a position to stand up now, but we can add DMD fields and use some of the workflow elements (e.g., the GeoBlacklight stylesheet) from that project. 
 
 We're in a holding pattern with Ichabod-to-Primo in production (see notes from previous meeting, below)
 
@@ -11,12 +11,12 @@ We're still interested in automating scheduled data source ETL via Jenkins (e.g.
 We're still interested in implementing the 'Collection' object, which has a dependency on larger data modeling considerations. In the mean time, though, we want to assign a collection name to the set of NYU Research Guides [3]
 
 Daniel mentioned two user stories recently proposed by David Ratzan and Tom Elliot of ISAW. 
-* The first [4] involves blog posts from Ancient World On-Line (AWOL), metadata from which have been extracted and ingested into a Zotero collection. These entries describe open-access items that in some cases already have records in Aleph. We would either need to filter out the redundant records or rely on common match-points and Primo's dedup/mrg algorithm. The nice thing about the second option is that we could augment traditional cataloging with curator annotations from the blog posts.  
+* The first [4] involves blog posts from Ancient World On-Line (AWOL), metadata from which have been extracted and ingested into a Zotero collection. These entries describe open-access items that in some cases already have records in Aleph. We would either need to filter out the redundant records or rely on common match-points and Primo's dedup/mrg algorithm. The nice thing about the second option is that we could augment traditional cataloging with curator annotations from the AWOL posts.  
 * The second proposed user story [5] is an ISAW image collection. They have 3,000 open access images exposed through Flickr, with 800-900 more in the queue. They mentioned some interest in using Omeka or the FDA for additional dissemination, but perhaps straight-to-Ichabod is another option. One neat thing about this image collection is that it's enriched with linked-data-friendly identifiers from Pleiades [6] and Pelagios [7]. 
 
-Now that she's been through Hydra Camp, we'd like to start inviting Heidi to sprint planning. Daniel still needs to discuss this with her.
+Now that she's been through Hydra Camp, we'd like to start inviting Heidi to sprint planning. Daniel will discuss with her.
 
-Some DLTS members will be attending the NE Regional Hydra meeting at Brown on May 7 [8]. Can anyone from KADD attend? Daniel is considering. 
+Some DLTS members will be attending the NE Regional Hydra meeting at Brown on May 7 [8]. Daniel is considering. Anyone else from KADD? Anyone from WebDev?
 
 [1] https://www.pivotaltracker.com/story/show/91601928
 
