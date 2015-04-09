@@ -1,3 +1,19 @@
+### 4/8/15
+
+Present: Daniel and Mike Haag (at KARMS), Esha and Corey (on Hangout); Carol was out sick
+
+We talked about the desired Collection object [1], and that our immediate need is something that can control collection name properties across all records in Ichabod. We added a task "Ensure that collection objects aren't solrized on persist to Fedora"). Something to consider down the road is whether we want things like Collections to have their own landing (or "identity") pages, in the way we have now for manifestations (a.k.a. resource titles). 
+
+We talked briefly about the two proposed ISAW user stories: a Zotero collection [2] and Flickr stream [3]. We're not sure if these are ready to be assigned in Sprint Planning, but it would be good to get input from the group.
+
+We talked about tasks associated with moving the Ichabod-Primo pipe into production. Having both Mike and Corey on the call was a good opportunity to revisit the list of UX issues and see how the remaining work can be shared and/or divided up. Corey put together a helpful list. Some of the chores still need to be captured in PivotalTracker.
+
+[1] https://www.pivotaltracker.com/story/show/91605284
+
+[2] https://www.pivotaltracker.com/story/show/91605710
+
+[3] https://www.pivotaltracker.com/story/show/91605860
+
 ### 4/1/15
 
 Present: Daniel, Esha, Carol. 
