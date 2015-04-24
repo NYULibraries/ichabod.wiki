@@ -1,3 +1,38 @@
+
+### 4/24/15 
+
+Present: Daniel, Esha
+
+We moved some stories from the icebox to the backlog, including one about keeping data-sources in Ichabod up-to-date [1]; adding a collection field for "Research Guides" [2]; adding collection metadata for ISAW images from Flickr [3], AWOL posts from Zotero [4], and integrating spreadsheet metadata for Indian Ocean postcards [5]
+
+Daniel mentioned that Web Services may not be able to rejoin Ichabod sprints in the short term, since they're still preoccupied with web presence redesign and the single-sign-on system. Not sure if that's a problem for now, since between DLTS and KADD we're able to continue working on new user stories for metadata modeling, added collections, and Primo ingest. We should feel free (per Roddy) to  consult with Barnaby and Hannan as needed for assistance with Jenkins, etc.
+
+Daniel mentioned his participation in a separate meeting on the status of web archives curation at NYU. Other attendees were Chela Weber, Don Mennerich, Janet Bunde, Tim Johnson, Kent Underwood. New user stories for web archives discovery are on hold, since NYU is in the process of migrating its Tamiment Web archives from CDL to ArchiveIT. As they review CDL files, Don and Chela are discovering issues with subscription costs and quality assurance. It turns out that out that Tamiment has 1589 seeds in CDL, and there is a need for enhanced standardization and appraisal. There's talk of a new library-wide strategic initiative dedicated to this effort. 
+
+Also at this meeting we discussed the ArchiveIt Research Service [6] and in particular, the possible use of WAT and WANE files. WAT (Web Archive Transformation) files "feature key metadata elements that represent every crawled resource in a collection and are derived from a collection's (W)ARC files." WANE (Web Archive Named Entities) files "contain a list of all of the people, places, and organizations in every text document of a collection, along with the timestamp of capture, and are derived from a collection's (W)ARC files." We're still interested in processing WARC files directly in Ichabod and doing our own entity recognition and extraction, but it will be interesting to see what sort of results come out of the WANE files. It's a paid service, so Daniel requested a quote from the Internet Archive.  Since we're just experimenting, though, maybe we can get a free trial. We might start with archived NYU Course Bulletins [7], proposed by Janet Bunde, since it's a public access collection and includes DACS [8] metadata. Another suggestion was the web archiving work being done by students in the Moving Image Archive Program (MIAP) [9], though it's not part of the library account, and doesn't have much DMD. Aruna seems to be involved in this project, and Daniel can follow up with her.
+
+Another collection of possible interest to Ichabod is Indigenous Media Online (IMO) [10].  Despite the title, though, the  items are not actually online. It's a collection of analog film and video being transferred from the Smithsonian to NYU. It's the catalog and web site that's online.  Since the resources are not digital format (yet), it's not quite within scope for Ichabod. A meeting is scheduled with Daniel, Angela Carreno, Carol, Alberto, and Esha, to discuss harvesting selected metadata, and possibly housing or rebuilding the full website since it includes more than just bibliographic data.  
+
+[1] https://www.pivotaltracker.com/story/show/91605190
+
+[2] https://www.pivotaltracker.com/story/show/91605284
+
+[3] https://www.pivotaltracker.com/story/show/91605860
+
+[4] https://www.pivotaltracker.com/story/show/91605710
+
+[5] https://www.pivotaltracker.com/story/show/88356576
+
+[6] https://webarchive.jira.com/wiki/display/ARS/Archive-It+Research+Services
+
+[7] https://archive.org/details/ArchiveIt-Collection-4517 
+
+[8] http://files.archivists.org/pubs/DACS2E-2013.pdf
+
+[9] http://www.nyu.edu/tisch/preservation/
+
+[10] http://filmcatalog.nmai.si.edu/intro/
+
 ### 4/8/15
 
 Present: Daniel and Mike Haag (at KARMS), Esha and Corey (on Hangout); Carol was out sick
