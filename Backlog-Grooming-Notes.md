@@ -8,7 +8,7 @@ We reviewed slides in advance of Hydra New England Meeting, which Kate, Esha, Da
 
 We reviewed the outline of a presentation for Open Repositories, which Carol, Kate and Daniel will be attending June 8-11.
 
-We created an epic (with 5 stories thus far) for entering HIDVL metadata into Ichabod [1]
+We created an epic (with 5 stories thus far) on entering HIDVL metadata into Ichabod [1]
 
 [1] https://www.pivotaltracker.com/epic/show/1836448
 
