@@ -4,7 +4,7 @@ Present: Daniel, Esha, Carol
 
 We discussed changing the Wednesday scrum time from 1pm to 11am, effective 5/20/15.
 
-We reviewed slides in advance of Hydra New England Meeting, which Kate, Esha, Daniel, and Carol are attending tomorrow.
+We reviewed slides in advance of Hydra New England Meeting, which Kate, Esha, Daniel, Carol, and Laura Henze are attending tomorrow.
 
 We reviewed the outline of a presentation for Open Repositories, which Carol, Kate and Daniel will be attending June 8-11.
 
