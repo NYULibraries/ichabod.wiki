@@ -1,3 +1,23 @@
+### 5/28/15
+
+Present: Daniel, Carol, Esha, Kate, Corey
+
+We started off talking about Open Repositories [1], e.g., getting the Ichabod presentation notes and slides in order before the conference starts on June 8th. 
+
+We spent most of the remainder of the meeting on a new epic [2], namely: "As other systems, I want to be able to receive data from Ichabod, so that I can make the data available to more users." We associated this epic with the tag "export". If you click on that tag, you'll see 7 user stories: 6 features and 1 chore. Thinking of this as an epic can help us produce a coherent strategy for our various export needs, e.g., MODS for the Indian Ocean postcards [3], MARC for HathiTrust via Zephyr [4]. OAI-PMH for Primo [5], etc. We agreed that a good first step in this epic is to set up the OAI endpoint in Ichabod [5]. 
+
+I neglected to post notes from the previous week's meeting, i.e., 5/21. We also started that meeting with an updates on Open Repositories planning. We then re-ordered, added, and edited stories in preparation for the next day's Sprint Planning. 
+
+[1] http://www.or2015.net/open-to-all/
+
+[2] https://www.pivotaltracker.com/epic/show/1875134 
+
+[3] https://www.pivotaltracker.com/story/show/95535238
+
+[4] https://www.pivotaltracker.com/story/show/95533474
+
+[5] https://www.pivotaltracker.com/story/show/80775522
+
 ### 5/6/15
 
 Present: Daniel, Esha, Carol
