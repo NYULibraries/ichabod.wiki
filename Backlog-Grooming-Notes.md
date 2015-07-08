@@ -1,3 +1,14 @@
+
+### 7/7/15
+
+Retrospective in lieu of more detailed notes from June: Even though Ichabod isn't an official NYU public interface, the site is open-access and people might stumble upon it. For that reason, Daniel drafted this FAQ [1]. We now need a chore to get it embedded in the site.
+
+We decided (tentatively) that the absence of a IP rights statement in Ichabod implies a resource is open-access. Also, that "title" and "discoverability" (inherited from the "collection" object) should be required fields. But should these be the *only* required fields? We want to confer with KADD on minimum requirements for geospatial resource discovery in BobCat, e.g., presence and granularity of subjects, coordinates, spatial location. We noted that geospatial DMD needs more specificity on the meaning of "date issued". We decided that the group would benefit from a meeting on Ichabod architecture, including methods for adding new fields to NYU core. We noted that there are problems currently with Research Guides tests and with Travis. We want to have Heidi review Nyucore fields from cataloger's perspective [3]. We're interested in enabling JSON endpoints for Drupal sites beyond just Rosie and Beard. Since Ichabod not an official UI, we decided "consistent display of fields" [3] is non-urgent, and placed it in Icebox.
+
+[1] https://www.pivotaltracker.com/story/show/97769492
+[2] https://www.pivotaltracker.com/story/show/97201160
+[3] https://www.pivotaltracker.com/story/show/73889788
+
 ### 5/28/15
 
 Present: Daniel, Carol, Esha, Kate, Corey
