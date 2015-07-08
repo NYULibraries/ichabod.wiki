@@ -3,11 +3,17 @@
 
 Retrospective in lieu of more detailed notes from June: Even though Ichabod isn't an official NYU public interface, the site is open-access and people might stumble upon it. For that reason, Daniel drafted this FAQ [1]. We now need a chore to get it embedded in the site.
 
-We decided (tentatively) that the absence of a IP rights statement in Ichabod implies a resource is open-access. Also, that "title" and "discoverability" (inherited from the "collection" object) should be required fields. But should these be the *only* required fields? We want to confer with KADD on minimum requirements for geospatial resource discovery in BobCat, e.g., presence and granularity of subjects, coordinates, spatial location. We noted that geospatial DMD needs more specificity on the meaning of "date issued". We decided that the group would benefit from a meeting on Ichabod architecture, including methods for adding new fields to NYU core. We noted that there are problems currently with Research Guides tests and with Travis. We want to have Heidi review Nyucore fields from cataloger's perspective [3]. We're interested in enabling JSON endpoints for Drupal sites beyond just Rosie and Beard. Since Ichabod not an official UI, we decided "consistent display of fields" [3] is non-urgent, and placed it in Icebox.
+We decided (tentatively) that the absence of a IP rights statement in Ichabod implies a resource is open-access. Also, that "title" and "discoverability" (inherited from the "collection" object) should be required fields. But should these be the *only* required fields? We want to confer with KADD on minimum requirements for geospatial resource discovery in BobCat, e.g., presence and granularity of subjects, coordinates, spatial location. We noted that geospatial DMD needs more specificity on the meaning of "date issued". We decided that the group would benefit from a meeting on Ichabod architecture, including methods for adding new fields to NYU core. We noted that there are problems currently with Research Guides tests and with Travis. We want to have Heidi review Nyucore fields from cataloger's perspective [3]. We're interested in enabling JSON endpoints for Drupal sites beyond just Rosie and Beard. Since Ichabod's not an official UI, we decided "consistent display of fields" [3] is non-urgent, and placed it in Icebox. Regarding Web archives, we are still awaiting delivery of WAT datasets from Archive.org, and we still need Kent (or delegates) to enrich the metadata in Archive-It, but in the mean time, Daniel's wondering [4] if we could use the API queries built into the Archive.org advanced search [5] to capture persistent URIs and obtain the persistent URI and more of the fields that are already there. The thing is, it seems the "number of results" parameter is being capped at 10.
 
 [1] https://www.pivotaltracker.com/story/show/97769492
+
 [2] https://www.pivotaltracker.com/story/show/97201160
+
 [3] https://www.pivotaltracker.com/story/show/73889788
+
+[4] https://www.pivotaltracker.com/story/show/98645612
+
+[5] https://archive.org/advancedsearch.php?q=afc+contemporary+composers&fl%5B%5D=collection&fl%5B%5D=creator&fl%5B%5D=format&fl%5B%5D=identifier&fl%5B%5D=language&fl%5B%5D=mediatype&fl%5B%5D=oai_updatedate&fl%5B%5D=rights&fl%5B%5D=subject&fl%5B%5D=title&sort%5B%5D=&sort%5B%5D=&sort%5B%5D=&rows=500&page=&callback=callback&save=yes&output=tables
 
 ### 5/28/15
 
