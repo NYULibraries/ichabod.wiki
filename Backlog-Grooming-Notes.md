@@ -1,3 +1,52 @@
+### 7/15/15 
+
+Present: Daniel, Carol, Esha
+
+We discussed the update to Ichabod Dev with Hannan's "login-integration" branch [1],[2], but it turns out that the new log-in functionality is not ready, so needs to be rolled back.
+
+We discussed tests failing on Travis [3] when loading records from The Masses. We decided to keep Masses out of Ichabod for the moment. However, we are committed to understanding and solving the problem so that Masses story is finished and that we have confidence in our infrastructure. Esha is reaching out to Barnaby for additional input. Daniel and Carol mentioned having Web Services re-engage with Ichabod, since they have more access to the full Ichabod stack, and they were planning to come back anyway.
+
+The Indian Ocean ingest is on hold pending resolution of the Travis issue. 
+
+* We talked about OAI dissemination for Primo and for DPLA. Corey has pointed out that the OAI gem is missing important functionality, and he has some ideas about building an OAI disseminator from scratch. We can d revisit this in sprint planning.
+
+* Carol did some research on exporting ichabod data to HathiTrust, DPLA, and WorldCat [4]. Daniel offered to take the next steps. [He and Corey have been looking at some of the pre-requisites for DPLA, via submission to ESDN]. Related to this is a chore to map Nyucore elements to Dublin Core, MARC, JSON-LD, etc. [5] 
+
+* Daniel had asked ISAW's Jill Golden for her mapping of Flickr [6] fields to Nyucore, but it was too late, as Jill had already left NYU for another position. He is following up with David Ratzan. 
+
+* Daniel will continue to attend backlog grooming during his Goddard leave, but Corey offered to stand in if he can't be there.
+
+* In case people stumble upon Ichabod unintentionally, we modified and scheduled a chore to have an "About" link embedded into the Ichabod home page [7].
+
+* We scheduled a chore to change (Aruna's) PDFs resource type from "Technical reports" to "Reports" [8]. The latter is less misleading for what we currently have, but we'll still need a controlled list of resource types at some point [9]. 
+
+* Discovery that Ichabod Prod was down made us realize we need better Nagios monitoring [10]
+
+* There's a chore to review the Nyucore element set through a catalogers eyes [11], to ensure consistency with BobCat and basic cataloging principles. This may be related to the "resource type" question above.
+
+
+[1] https://www.pivotaltracker.com/story/show/99134430 
+
+[2] https://github.com/NYULibraries/ichabod/tree/feature/login-integration
+
+[3] https://www.pivotaltracker.com/story/show/96673142
+
+[4] https://www.pivotaltracker.com/story/show/97205392
+
+[5]https://www.pivotaltracker.com/story/show/97204750
+
+[6] https://www.pivotaltracker.com/story/show/91605860
+
+[7] https://www.pivotaltracker.com/story/show/97769492
+
+[8] https://www.pivotaltracker.com/story/show/97760200
+
+[9] E.g., building on http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=elements#H7, http://metadataregistry.org/concept/list/vocabulary_id/46.html, http://metadataregistry.org/concept/list/vocabulary_id/37.html, http://metadataregistry.org/conceptprop/list/concept_id/529.html 
+
+
+[10] https://www.pivotaltracker.com/story/show/99133930
+
+[11] Rhttps://www.pivotaltracker.com/story/show/97201160
 
 ### 7/8/15
 
