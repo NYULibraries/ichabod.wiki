@@ -8,7 +8,7 @@ We discussed tests failing on Travis [3] when loading records from The Masses. W
 
 The Indian Ocean ingest is on hold pending resolution of the Travis issue. 
 
-We talked about OAI dissemination for Primo and for DPLA. Corey has pointed out that WGBH OAI gem is missing important functionality, and he has some ideas about building an OAI disseminator from scratch. We can d revisit this in sprint planning.
+We talked about OAI dissemination for Primo and for DPLA. Corey has pointed out that WGBH OAI gem is missing important functionality, and he has some ideas about building an OAI disseminator from scratch. We can revisit this in sprint planning.
 
 Carol did some research on exporting ichabod data to HathiTrust, DPLA, and WorldCat [4]. Daniel offered to take the next steps. [He and Corey have been looking at some of the pre-requisites for DPLA, via submission to ESDN]. Related to this is a chore to map Nyucore elements to Dublin Core, MARC, JSON-LD, etc. [5] 
 
