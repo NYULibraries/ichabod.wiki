@@ -4,7 +4,7 @@ Present: Daniel, Carol, Esha
 
 We discussed the update to Ichabod Dev with Hannan's "login-integration" branch [1],[2], but it turns out that the new log-in functionality is not ready, so needs to be rolled back.
 
-We discussed tests failing on Travis [3] when loading records from The Masses. We decided to keep Masses out of Ichabod for the moment. However, we are committed to understanding and solving the problem so that Masses story is finished and that we have confidence in our infrastructure. Esha is reaching out to Barnaby for additional input. Daniel and Carol mentioned having Web Services re-engage with Ichabod, since they have more access to the full Ichabod stack, and they were planning to come back anyway.
+We discussed tests failing on Travis [3] when loading records from The Masses. We decided to keep Masses out of Ichabod for the moment. However, we are committed to understanding and solving the problem so that the Masses story can be finished and so we have confidence in our infrastructure. Esha is reaching out to Barnaby for additional input. Daniel and Carol mentioned having Web Services re-engage with Ichabod, since they have more access to the full Ichabod stack, and they were planning to come back anyway.
 
 The Indian Ocean ingest is on hold pending resolution of the Travis issue. 
 
