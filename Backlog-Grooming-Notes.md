@@ -8,21 +8,21 @@ We discussed tests failing on Travis [3] when loading records from The Masses. W
 
 The Indian Ocean ingest is on hold pending resolution of the Travis issue. 
 
-* We talked about OAI dissemination for Primo and for DPLA. Corey has pointed out that the OAI gem is missing important functionality, and he has some ideas about building an OAI disseminator from scratch. We can d revisit this in sprint planning.
+We talked about OAI dissemination for Primo and for DPLA. Corey has pointed out that the OAI gem is missing important functionality, and he has some ideas about building an OAI disseminator from scratch. We can d revisit this in sprint planning.
 
-* Carol did some research on exporting ichabod data to HathiTrust, DPLA, and WorldCat [4]. Daniel offered to take the next steps. [He and Corey have been looking at some of the pre-requisites for DPLA, via submission to ESDN]. Related to this is a chore to map Nyucore elements to Dublin Core, MARC, JSON-LD, etc. [5] 
+Carol did some research on exporting ichabod data to HathiTrust, DPLA, and WorldCat [4]. Daniel offered to take the next steps. [He and Corey have been looking at some of the pre-requisites for DPLA, via submission to ESDN]. Related to this is a chore to map Nyucore elements to Dublin Core, MARC, JSON-LD, etc. [5] 
 
-* Daniel had asked ISAW's Jill Golden for her mapping of Flickr [6] fields to Nyucore, but it was too late, as Jill had already left NYU for another position. He is following up with David Ratzan. 
+Daniel had asked ISAW's Jill Golden for her mapping of Flickr [6] fields to Nyucore, but it was too late, as Jill had already left NYU for another position. He is following up with David Ratzan. 
 
-* Daniel will continue to attend backlog grooming during his Goddard leave, but Corey offered to stand in if he can't be there.
+Daniel will continue to attend backlog grooming during his Goddard leave, but Corey offered to stand in if he can't be there.
 
-* In case people stumble upon Ichabod unintentionally, we modified and scheduled a chore to have an "About" link embedded into the Ichabod home page [7].
+In case people stumble upon Ichabod unintentionally, we modified and scheduled a chore to have an "About" link embedded into the Ichabod home page [7].
 
-* We scheduled a chore to change (Aruna's) PDFs resource type from "Technical reports" to "Reports" [8]. The latter is less misleading for what we currently have, but we'll still need a controlled list of resource types at some point [9]. 
+We scheduled a chore to change (Aruna's) PDFs resource type from "Technical reports" to "Reports" [8]. The latter is less misleading for what we currently have, but we'll still need a controlled list of resource types at some point [9]. 
 
-* Discovery that Ichabod Prod was down made us realize we need better Nagios monitoring [10]
+Discovery that Ichabod Prod was down made us realize we need better Nagios monitoring [10]
 
-* There's a chore to review the Nyucore element set through a catalogers eyes [11], to ensure consistency with BobCat and basic cataloging principles. This may be related to the "resource type" question above.
+There's a chore to review the Nyucore element set through a catalogers eyes [11], to ensure consistency with BobCat and basic cataloging principles. This may be related to the "resource type" question above.
 
 
 [1] https://www.pivotaltracker.com/story/show/99134430 
