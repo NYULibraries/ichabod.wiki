@@ -1,3 +1,46 @@
+### 9/16/15 
+
+Present: Daniel, Esha, Carol
+
+The chore [1] of mapping Nyucore to MODS is largely done [2]. In order to conform more fully to ESDN requirements [3], Daniel reviewed/added 3 elements in the mapping table along with their DPLA label, DPLA property, and MODS Elements. Here are the DPLA labels:
+
+* "Is Shown At" (i.e., backlink to original repository record)
+
+* " Preview" (i.e., thumbnail image URL)
+
+* "Provider"
+
+See mapping table for details [3].
+
+Daniel suggested that "Is Shown At" be mapped Nyucore "citation"; and that we add new Nyucore elements for (1.) "Preview" (i.e., thumbnail image) and (2.) "Data provider" (for which the value in Ichabod will presumably always be "NYU"). 
+
+We were awaiting feedback from Sally and Chela about the FAB harvest user story [4], though we may have enough information in Corey's draft mapping.
+
+There's a new programmer in DLTS named David Arjanic who may be able to join the Ichabod project.
+
+We should consider planning a sprint with support from Data Curation Experts [5]. One possibility would be to help us migrate to Fedora 4, though reported F4 performance bottlenecks might argue for holding off for a while. Others ideas include items from the Ichabod Futures wishlist. Daniel will explore possible funding options with Cabinet.
+
+Daniel and Carol have reached out to SocHum, IFA, and ISAW, to schedule site visits and demonstrate Ichabod functionality, collect more user stories, and in general find out whether Ichabod is helping (or can help) them meet their users' needs.
+
+Work is proceeding on Indian Oceans Postcard user stories [6], [7]
+
+Daniel will give a brief update on Ichabod at an E-Access Brown Bag event on Thursday.
+
+
+[1] https://www.pivotaltracker.com/story/show/97205392
+
+[2] https://docs.google.com/spreadsheets/d/1nzXtEP0DC2izJDIuGvLWYwSMqWaiX0hBanz6w4znfYg/edit#gid=1090730621 
+
+[3]  http://empirestate.digital/contributors/metadata-requirements/
+
+[4] https://www.pivotaltracker.com/story/show/99610988
+
+[5] http://curationexperts.com/
+
+[6] https://www.pivotaltracker.com/story/show/95535238
+
+[7] https://www.pivotaltracker.com/story/show/88356576
+
 ### 7/15/15 
 
 Present: Daniel, Carol, Esha
