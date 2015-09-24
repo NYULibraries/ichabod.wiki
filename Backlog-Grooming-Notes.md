@@ -2,7 +2,7 @@
 
 Present: Daniel, Esha, Carol
 
-The chore [1] of mapping Nyucore to MODS is largely done [2]. In order to conform more fully to ESDN requirements [3], Daniel reviewed/added 3 elements in the mapping table along with their DPLA label, DPLA property, and MODS Elements. Here are the DPLA labels:
+The chore [1] of mapping Nyucore to MODS is largely done [2]. In order to conform more fully to ESDN requirements [3], Daniel reviewed or added 3 elements in the mapping table along with their DPLA label, DPLA property, and MODS Elements:
 
 * "Is Shown At" (i.e., backlink to original repository record)
 
@@ -12,7 +12,7 @@ The chore [1] of mapping Nyucore to MODS is largely done [2]. In order to confor
 
 See mapping table for details [3].
 
-Daniel suggested that "Is Shown At" be mapped Nyucore "citation"; and that we add new Nyucore elements for (1.) "Preview" (i.e., thumbnail image) and (2.) "Data provider" (for which the value in Ichabod will presumably always be "NYU"). 
+Daniel suggested that "Is Shown At" be mapped to Nyucore "citation"; and that we add new Nyucore elements for (1.) "Preview" (i.e., thumbnail image) and (2.) "Data provider" (for which the value in Ichabod will presumably always be "NYU"). 
 
 We were awaiting feedback from Sally and Chela about the FAB harvest user story [4], though we may have enough information in Corey's draft mapping.
 
@@ -24,7 +24,7 @@ Daniel and Carol have reached out to SocHum, IFA, and ISAW, to schedule site vis
 
 Work is proceeding on Indian Oceans Postcard user stories [6], [7]
 
-Daniel will give a brief update on Ichabod at an E-Access Brown Bag event on Thursday.
+Daniel will give a brief update on Ichabod at an E-Access Brown Bag event on Friday.
 
 
 [1] https://www.pivotaltracker.com/story/show/97205392
