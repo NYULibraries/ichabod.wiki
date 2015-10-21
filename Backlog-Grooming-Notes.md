@@ -1,3 +1,52 @@
+### 10/14/15
+
+Present: Daniel, Esha, Carol
+
+Daniel will invite Reed to join sprint planning and scrum meetings, with the understanding that OCLC Reclamation may delay active participation.
+
+Daniel will review crosswalk from geospatial metadata elements [1] to Nyucore [2]
+
+The Masses source reader is to be reactivated [3], with designation as WIP (work in progress).
+
+Kate appears to be finished with the Indian Ocean Postcards story [4]. Ready to load postcard metadata into Ichabod.
+
+Daniel will "accept" completed chore for DPLA export criteria [1] and remove references to WorldCat and HathiTrust
+
+Carol will talk with Tom Elliot about issues with the AWOL Index data [6]. Why is he escaping certain Unicode characters in his JSON output? Is he OK with Ichabod ingesting only records that include "subordinate resource" fields but not any "is part of" fields?
+
+Regarding Arabic Collections [7]: We can harvest Solr JSON data through Drupal, but it's lossy compared to the MARC data that's on GitHub. Consider trade-off between using Ichabod as an aggregation hub vs. loading into Aleph when MARC is available. What are the implications for long-term metadata management and sustainable workflows?
+
+[1] https://www.pivotaltracker.com/story/show/91601928
+
+[2] Column F in https://docs.google.com/spreadsheets/d/1nzXtEP0DC2izJDIuGvLWYwSMqWaiX0hBanz6w4znfYg/edit#gid=1090730621
+
+[3] https://www.pivotaltracker.com/story/show/105666520
+
+[4] https://www.pivotaltracker.com/story/show/88356576
+
+[5] https://www.pivotaltracker.com/story/show/97205392
+
+[6] https://www.pivotaltracker.com/story/show/91605710
+
+[7] https://www.pivotaltracker.com/story/show/105109572
+
+### 10/7/15
+
+Daniel will speak with April Hathcock about boilerplate copyright statement for digital media: Masses, Rosie, NYU Press, Wojnorowicz, HIDVL, which, like thumbnail images, and link to resource, is a requirement for DPLA mapping.
+
+He'll also be meeting with Don Mennerich about additional user stories (and possible harvesting techniques) for Web site archives (given the scant DMD available for the Comoposers Websites collections).
+
+We need closure on the FAB mapping story [1]
+
+[1] https://www.pivotaltracker.com/story/show/99610988
+
+
+### 9/30/15
+
+Present: Daniel, Corey, Flannon, Carol
+
+We spent the whole meeting discussing infrastructure ideas with Flannon. 
+
 ### 9/16/15 
 
 Present: Daniel, Esha, Carol
