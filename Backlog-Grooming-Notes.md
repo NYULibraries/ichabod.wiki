@@ -1,3 +1,38 @@
+### 11/4/15
+
+Present: Daniel, Carol
+
+We noted that we have a product discussion session scheduled for 11/17, 12-2pm, in the DLTS conference room: "Agenda: an informal discussion of Ichabod-as-a-product, where it's going, where we want it to go. Lunch will be served."
+
+We are setting up a meeting with project sponsors for some time after that. The sponsors, you may recall, were Michael Stoller, Roddy Austin, David Millman, and Marty Kurth. Now that Marty's gone, Daniel and Nina S. will need to fill in. We want to use this meeting to make sure we're still in alignment with the Library's strategic goals, check in on getting the Hydra CLA signed, and consult with Michael Stoller on the relationship between Ichabod and the new Strategic Initiative 4.5: "Develop a plan to collect and provide appropriate access to free electronic resources that may require local storage or repository infrastructure, including materials from the internet and other sources and purchased materials in 'born-digital' format that are not presently supported for the general collections."
+
+Based on some additional feedback from Aruna, we modified or added chores regarding the South Asian NGO Reports. At least one issue seems to be an FDA input error, i.e., inserting the original server URL into the dc.identifier.citation field. According to the relevant DCMI spec (or proposed spec [0]), it seems this field should contain a *bibliographic* citation.  
+
+Two of Aruna's issues are specific to Primo rather than Ichabod, i.e., the current ordering of imprint elements [1] and mapping of "Citation" to  "Related Titles: Series:" in BobCat. [1.5]. Question: should this instead be mapped to "addinfolink" in PNX? Is there something more specific that can represent "the object as found in its original location", i.e., before it was copied and stored in the FDA?
+
+We discussed whether an additional Ichabod tech meeting would help move the OAI story [2] forward. Corey reminded us afterward in scrum that there's already a breakdown of OAI tasks from the last Tech meeting, and these could be turned into new subordinate user stories. 
+
+We added a new story for web archives, this time focusing on the Tamiment collection that often includes rich DMD [3]
+
+We noted progress being made in stories for gis data sets [4], NYU Press  Open Access books [5] and AWOL [6]. (And Tom agreed to provide field mappings between AWOL in Nyucore, but we need to remind him.)
+
+
+[0] http://dublincore.org/usage/meetings/2002/05/citproposal.html
+
+[1] https://www.pivotaltracker.com/story/show/106640866
+
+[1.5] https://www.pivotaltracker.com/story/show/106640724
+
+[2] https://www.pivotaltracker.com/story/show/80775522
+
+[3] https://www.pivotaltracker.com/story/show/107401726
+
+[4] https://www.pivotaltracker.com/story/show/91601928
+
+[5] https://www.pivotaltracker.com/story/show/106210416
+
+[6] https://www.pivotaltracker.com/story/show/91605710
+
 ### 10/14/15
 
 Present: Daniel, Esha, Carol
