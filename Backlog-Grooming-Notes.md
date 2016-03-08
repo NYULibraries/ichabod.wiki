@@ -1,3 +1,15 @@
+### 3/2/16
+
+Present: Daniel, Esha, Carol
+
+Daniel mentioned that he, Corey, Reed, and Mike met yesterday to review options for the remaining (i.e., not yet mapped) Nyucore fields to external vocabularies (e.g., BIBFRAME), and the relationship of Nyucore vocabulary to the new metadata_fields.yml file as well as nyucore_datastream, and app/models/nyucore.rb. This mapping work should help when adding new collections to Ichabod, or when exporting Ichabod content to external aggregators. 
+
+We queued up stories around OAI for next week's Sprint Planning. 
+
+We closed (and retroactively pointed) an old story about Nyucore, which referred to the planning work before and during the recent hackfest.  
+
+We talked about archival objects from the Wojnarovicz collection, e.g., images of his art works, and what it means for them to be presented independently of their original contexts. Daniel had received feedback from Collections Steering questioning the value of objects presented in this way. still, we want to get the mapping finished from FAB to Ichabod to Primo Dev, so we can at least evaluate the work that's been done so far and consider use cases from various perspectives (e.g., both both archivists and art historians). 
+
 ### 11/4/15
 
 Present: Daniel, Carol
