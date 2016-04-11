@@ -1,3 +1,44 @@
+### 4/6/16 (combined with earlier meetings)
+
+Some items from the last few Backlog Grooming sessions:
+
+We noted that Corey, David, and Esha are actively working on the D.R.Y.  The Blacklight OAI gem epic [1] is on hold pending completion DRY Nyucore stories [2-3]
+
+We want to iterate on the web archive story, this time targeting a website with ample Dublin Core fields, e.g., something from the Tamiment collection that was fully cataloged [4]. "Anarchism", for example, has a good metadata-rich collection record [5]. Not sure about the seed [URL-level] records.  At some point, we'd also like to revisit the Composer web sites, but we'll need to find a way to process non-DC metadata from the WARC or WAT files. Carol has monthly meetings that  includes Jefferson Bailey so she can ask him to advise on latest recommended practices. 
+
+Regarding Wojnarowicz, ACM confirmed that current DMD capture and display in BobCat Dev is good enough to present to Special Collections. Carol will arrange a meeting with them to which all Ichabodians will be invited and people can self-select via RSVP. While not a prerequisite of the meeting, Daniel mentioned that call number could be mapped to Dublin Core "Source" element [6], but PNX mapping may be trickier. Also, this will be an opportunity to try out our new workflow for adding fields to Nyucore. 
+
+Based on inquiry from Data Services (via Mike Haag), we created a user story for enriching Metalib records before exporting to Primo [7]. (In a separate conversation, Reed suggested that many of the 1,500 Metalib information resource descriptions (IRDs) may have full record counterparts in WorldCat, so we need to check there first before considering enrichment. )
+
+Regarding South Asian NGO reports, we reminded ourselves that the reason Mike can't re-sequence publisher name, publisher date, and publisher collection (per Aruna's request, [8]) is that they're being captured in unqualified DC in the current FDA. Once the DSpace upgrade is complete, we will have the option to use the more nuanced DC-Terms, which will also help with the previous issue of "date" types. Incidentally, Aruna stopped by KARMS to thank us for the team's work and to emphasize the value of capturing subject headings through Ichabod (which we already do, actually) and to export records to WorldCat (which we don't).
+
+We may want to ask Reed to take on ISAW Flickr story. Not sure we ever resolved issue reported by David of Flickr API data exchange throttling.
+
+We noted that archives discovery portal work will resume in the summer. Still open question whether, post FAB, it will continue to use Blacklight or switch to ArchiveSpace (which is developing its own attractive UI courtesy of Yale). There's interest in building a Findings Aids portal API that Ichabod and other apps can work with once ACM signs off on the new platform. 
+
+We still want to change Nyucore application profile to re-use terms from external ontologies, possibly from BIBFRAME Lite [9]. 
+
+
+
+[1] https://www.pivotaltracker.com/epic/show/2181230
+
+[2] https://www.pivotaltracker.com/story/show/113562183
+
+[3] https://www.pivotaltracker.com/story/show/113569497
+
+[4] https://www.pivotaltracker.com/story/show/116615885
+
+[5] https://partner.archive-it.org/seam/resource/collectionFeed?accountId=567&collectionId=6335
+
+[6] https://www.pivotaltracker.com/story/show/117062979
+
+[7] https://www.pivotaltracker.com/story/show/116361615
+
+[8] https://www.pivotaltracker.com/story/show/106640866
+
+[9] http://www.bibfra.me/
+
+
 ### 3/2/16
 
 Present: Daniel, Esha, Carol
