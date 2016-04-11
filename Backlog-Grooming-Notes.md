@@ -2,7 +2,7 @@
 
 Some items from the last few Backlog Grooming sessions:
 
-We noted that Corey, David, and Esha are actively working on the D.R.Y.  The Blacklight OAI gem epic [1] is on hold pending completion DRY Nyucore stories [2-3]
+The Blacklight OAI gem epic [1] is on hold pending completion DRY Nyucore stories [2-3].
 
 We want to iterate on the web archive story, this time targeting a website with ample Dublin Core fields, e.g., something from the Tamiment collection that was fully cataloged [4]. "Anarchism", for example, has a good metadata-rich collection record [5]. Not sure about the seed [URL-level] records.  At some point, we'd also like to revisit the Composer web sites, but we'll need to find a way to process non-DC metadata from the WARC or WAT files. Carol has monthly meetings that  includes Jefferson Bailey so she can ask him to advise on latest recommended practices. 
 
