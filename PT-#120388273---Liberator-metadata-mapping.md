@@ -2,7 +2,7 @@
 |-------|---------|----------|-----|-------|
 |addinfolink||||
 |addinfotext||||
-|available|url|N||http://sites.dlib.nyu.edu/viewer/books/lib000013|
+|available|url|N||http://hdl.handle.net/2333.1/9s4mw87m|
 |citation||||
 |contributor||||
 |creator|sm_author|Y||<ul><li>Eastman, Max, 1883-1969, ed.</li><li>Eastman, Crystal, 1881-1928, ed.</li><li>Watts, Theodore F., ctb.</li>|
@@ -15,7 +15,7 @@
 |geometry|n/a|n/a|n/a|n/a|
 |identifier||||
 |isbn||||
-|language||||
+|language|sm_language|Y||English|
 |location||||
 |publisher|sm_publisher|Y||Liberator Publishing Co.|
 |relation||||
