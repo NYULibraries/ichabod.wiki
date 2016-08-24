@@ -1,3 +1,6 @@
+[Pivotal Tracker #120388273: As an NYU Patron, I want to discover issues of The Liberator in Bobcat, so that I can use these resources in my research.](https://www.pivotaltracker.com/n/projects/1025368/stories/120388273)
+
+
 |Ichabod|Liberator|Multivalue|Notes|Example|
 |-------|---------|----------|-----|-------|
 |addinfolink|||||
