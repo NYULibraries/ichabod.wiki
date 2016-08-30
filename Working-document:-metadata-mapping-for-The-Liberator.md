@@ -18,7 +18,7 @@
 |geometry|n/a|n/a|n/a|n/a|
 |identifier|ss_handle|N||http://hdl.handle.net/2333.1/9s4mw87m|
 |isbn|n/a|n/a|n/a|n/a|
-|language|sm_language|Y||English|
+|language|sm_language_code|Y||eng|
 |location|||||
 |publisher|sm_publisher|Y||Liberator Publishing Co.|
 |relation|||||
