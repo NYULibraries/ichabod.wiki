@@ -14,7 +14,7 @@
 |description|||Might need to hardcode this.||
 |discoverable|||||
 |edition|||||
-|format|||Might need to hardcode this.||
+|format|n/a|n/a|n/a|Use `type` field for format.|
 |geometry|n/a|n/a|n/a|n/a|
 |identifier|ss_handle|N||http://hdl.handle.net/2333.1/9s4mw87m|
 |isbn|n/a|n/a|n/a|n/a|
@@ -32,5 +32,5 @@
 |subject_spatial|n/a|n/a|n/a|n/a|
 |subject_temporal|n/a|n/a|n/a|n/a|
 |title|ss_title|N||The Liberator, January 1919|
-|type|||||
+|type|"Journal"||||
 |version|||||
