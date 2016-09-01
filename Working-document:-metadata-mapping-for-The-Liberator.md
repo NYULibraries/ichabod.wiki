@@ -9,7 +9,7 @@
 |citation||Might need to be constructed using multiple fields.||
 |contributor|||||
 |creator|sm_author|Y||<ul><li>Eastman, Max, 1883-1969, ed.</li><li>Eastman, Crystal, 1881-1928, ed.</li><li>Watts, Theodore F., ctb.</li>|
-|data_provider|sm_provider_code|Y|Might want to have Ichabod translate the code into the label.  RStar and Viewer Drupal have list of all providers for Viewer.|tamwag|
+|data_provider|sm_provider_code|Y|Two possibilities:<ul><li>Might want to have Ichabod translate the code into the label.  RStar and Viewer Drupal have list of all providers for Viewer.</li><li>This field should always have value "NYU", to meet DPLA's requirements downstream.  Should be populated on export, not on ingest into Ichabod.|<ul><li>tamwag</li><li>NYU</li></ul>|
 |date|ss_publication_date_text|N|There is a multi-valued sm_publication_date_text field|January 1919|
 |description|||Might need to hardcode this.||
 |discoverable|||||
