@@ -26,7 +26,7 @@
 |resource_set|||||
 |restrictions|||||
 |rights|||||
-|series|sm_field_volume?|Y||1|
+|series|n/a|n/a|n/a|This is intended to be used for searching for all items in a collection.  Should not contain the volume number for a periodical.|
 |subject|sm_subject_label|Y||<ul><li>Socialism -- Periodicals</li><li> Socialism -- United States -- Periodicals</li><li> Communism -- Periodicals</li>|
 <str>Communism -- United States -- Periodicals</str>|
 |subject_spatial|n/a|n/a|n/a|n/a|
