@@ -27,8 +27,7 @@
 |restrictions|||||
 |rights|||||
 |series|n/a|n/a|n/a|This is intended to be used for searching for all items in a collection.  Should not contain the volume number for a periodical.|
-|subject|sm_subject_label|Y||<ul><li>Socialism -- Periodicals</li><li> Socialism -- United States -- Periodicals</li><li> Communism -- Periodicals</li>|
-<str>Communism -- United States -- Periodicals</str>|
+|subject|sm_subject_label|Y||<ul><li>Socialism -- Periodicals</li><li> Socialism -- United States -- Periodicals</li><li> Communism -- Periodicals</li><li>Communism -- United States -- Periodicals</li>|
 |subject_spatial|n/a|n/a|n/a|n/a|
 |subject_temporal|n/a|n/a|n/a|n/a|
 |title|ss_title|N||The Liberator, January 1919|
