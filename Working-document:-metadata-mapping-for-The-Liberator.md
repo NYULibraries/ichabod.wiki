@@ -9,10 +9,10 @@
 |citation||Might need to be constructed using multiple fields.||
 |contributor|sm_author||Y|<ul><li>Eastman, Max, 1883-1969, ed.</li><li>Eastman, Crystal, 1881-1928, ed.</li><li>Watts, Theodore F., ctb.</li>|
 |creator|||Is it the case that for The Liberator there is no creator? Only contributor and publisher?||
-|data_provider|sm_provider_code|Y|This field should always have value "NYU", to meet DPLA's requirements downstream.  Should be populated on export, not on ingest into Ichabod.|"NYU"|
+|data_provider|sm_provider_code|Y|This field should always have value "NYU", to meet DPLA's requirements downstream.  Should be populated on export, not on ingest into Ichabod.|NYU|
 |date|ss_publication_date_text|N|There is a multi-valued sm_publication_date_text field.  In Ichabod YAML file, this field is specified as type `data`, which presumably means Solr date.|sm_publication_date_text: "January 1919"|
 |description|||Might need to hardcode this.||
-|discoverable||||"Yes"|
+|discoverable||||Yes|
 |edition|||||
 |format|n/a|n/a|n/a|Use `type` field for format.|
 |geometry|n/a|n/a|n/a|n/a|
