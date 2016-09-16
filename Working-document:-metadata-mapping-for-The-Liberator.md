@@ -12,7 +12,7 @@
 |data_provider|sm_provider_code|Y|This field should always have value "NYU", to meet DPLA's requirements downstream.  Should be populated on export, not on ingest into Ichabod.|"NYU"|
 |date|ss_publication_date_text|N|There is a multi-valued sm_publication_date_text field.  In Ichabod YAML file, this field is specified as type `data`, which presumably means Solr date.|sm_publication_date_text: "January 1919"|
 |description|||Might need to hardcode this.||
-|discoverable|||||
+|discoverable||||"Yes"|
 |edition|||||
 |format|n/a|n/a|n/a|Use `type` field for format.|
 |geometry|n/a|n/a|n/a|n/a|
